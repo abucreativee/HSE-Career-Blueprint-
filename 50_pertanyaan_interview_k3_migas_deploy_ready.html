@@ -1,0 +1,2498 @@
+<!DOCTYPE html>
+<html lang="id" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="50 Pertanyaan Interview K3 Migas Level Entry (0–3 Tahun) lengkap dengan 6 rumus menjawab (PREP, PPF, STAR, DCA, AHLT, TBC), contoh jawaban lapangan, dan timer latihan."
+  />
+  <title>HSEPREP Migas — 50 Pertanyaan Interview K3 Level Entry (0–3 Tahun)</title>
+
+  <!-- Google Fonts: Inter & Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            display: ['Space Grotesk', 'Inter', 'sans-serif']
+          },
+          colors: {
+            brand: {
+              bg: '#050505',
+              surface: '#0B0B0C',
+              text: '#F5F5F5',
+              muted: '#9A9A9F',
+              accent: '#E11D2E',
+              accentHover: '#FF2D3F',
+              accentDeep: '#7F0F18'
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --bg: #050505;
+      --surface: #0B0B0C;
+      --card: rgba(255, 255, 255, 0.03);
+      --border: rgba(255, 255, 255, 0.08);
+      --border-strong: rgba(255, 255, 255, 0.14);
+      --text: #F5F5F5;
+      --muted: #9A9A9F;
+      --accent: #E11D2E;
+      --accent-hover: #FF2D3F;
+      --accent-deep: #7F0F18;
+      --accent-glow: rgba(225, 29, 46, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    .font-display {
+      font-family: 'Space Grotesk', 'Inter', sans-serif;
+    }
+
+    /* Subtle Dot Grid inside Cards */
+    .bg-dot-grid {
+      background-image: radial-gradient(rgba(255, 255, 255, 0.065) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+
+    /* Hero Top Light Rays */
+    @keyframes rayPulse {
+      0%, 100% {
+        opacity: 0.14;
+        transform: translateX(-50%) scale(1);
+      }
+      50% {
+        opacity: 0.22;
+        transform: translateX(-50%) scale(1.06);
+      }
+    }
+
+    .hero-light-rays {
+      position: absolute;
+      top: -140px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(1150px, 140vw);
+      height: 620px;
+      background: conic-gradient(
+        from 180deg at 50% 0%,
+        transparent 0deg,
+        rgba(127, 15, 24, 0.35) 145deg,
+        rgba(225, 29, 46, 0.55) 180deg,
+        rgba(127, 15, 24, 0.35) 215deg,
+        transparent 360deg
+      );
+      filter: blur(72px);
+      pointer-events: none;
+      animation: rayPulse 8s ease-in-out infinite;
+      z-index: 0;
+    }
+
+    /* Smooth Zero-CLS Accordion Drawer */
+    .accordion-grid {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 340ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .accordion-grid.accordion-open {
+      grid-template-rows: 1fr;
+    }
+
+    /* Featured Gradient Border */
+    .featured-border-card {
+      position: relative;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.05) 0%, rgba(225, 29, 46, 0.06) 100%);
+    }
+
+    .featured-border-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      padding: 1px;
+      background: linear-gradient(
+        145deg,
+        rgba(255, 255, 255, 0.24),
+        rgba(225, 29, 46, 0.65),
+        rgba(255, 255, 255, 0.06)
+      );
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      pointer-events: none;
+    }
+
+    /* Subtle Noise/Grain Overlay (3% opacity) */
+    .noise-layer {
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+      opacity: 0.03;
+    }
+
+    /* Fade-up Reveal Animation */
+    .reveal-section {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 600ms cubic-bezier(0.22, 1, 0.36, 1),
+        transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal-section.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero-light-rays {
+        animation: none !important;
+        opacity: 0.16 !important;
+      }
+      .accordion-grid {
+        transition: none !important;
+      }
+      .reveal-section {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body class="min-h-screen bg-[#050505] text-[#F5F5F5] selection:bg-[#E11D2E] selection:text-white relative">
+  <!-- Global Subtle Noise Overlay -->
+  <div class="fixed inset-0 noise-layer pointer-events-none z-50" aria-hidden="true"></div>
+
+  <!-- Outer App Window Container -->
+  <div class="max-w-[1400px] mx-auto my-2 sm:my-4 px-2 sm:px-4">
+    <div class="relative rounded-[24px] sm:rounded-[32px] bg-[#070708] border border-white/[0.08] shadow-[0_0_80px_rgba(0,0,0,0.9),inset_0_1px_0_rgba(255,255,255,0.06)] overflow-hidden">
+      <!-- Top Hero Radial/Conic Light Rays -->
+      <div class="hero-light-rays" aria-hidden="true"></div>
+
+      <!-- ================================================================
+           STICKY GLASS NAVIGATION BAR
+           ================================================================ -->
+      <header class="sticky top-0 z-40 backdrop-blur-xl bg-[#050505]/80 border-b border-white/[0.07]">
+        <div class="max-w-[1220px] mx-auto px-4 sm:px-8 h-16 flex items-center justify-between gap-4">
+          <!-- Brand -->
+          <a href="#top" class="flex items-center gap-2.5 group focus:outline-none" aria-label="HSEPREP Migas Home">
+            <div class="w-8 h-8 rounded-[10px] bg-gradient-to-br from-[#E11D2E] to-[#7F0F18] flex items-center justify-center shadow-[0_0_20px_rgba(225,29,46,0.45)] border border-white/20">
+              <svg class="w-4 h-4 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-display font-bold text-sm tracking-tight text-[#F5F5F5] leading-none">
+                HSE<span class="text-[#E11D2E]">PREP</span>
+              </span>
+              <span class="text-[10px] font-mono text-[#9A9A9F] tracking-wider mt-0.5">
+                MIGAS 0–3 THN
+              </span>
+            </div>
+          </a>
+
+          <!-- Desktop Nav -->
+          <nav class="hidden md:flex items-center gap-7 text-[13px] font-medium text-[#9A9A9F]">
+            <a href="#bank-soal" class="hover:text-[#F5F5F5] transition-colors">Bank 50 Soal</a>
+            <a href="#arsitektur-rumus" class="hover:text-[#F5F5F5] transition-colors">6 Rumus Jawaban</a>
+            <a href="#aturan-emas" class="hover:text-[#F5F5F5] transition-colors">5 Aturan Emas</a>
+            <a href="#roadmap-7-hari" class="hover:text-[#F5F5F5] transition-colors">Roadmap 7 Hari</a>
+          </nav>
+
+          <!-- Progress & Primary CTA -->
+          <div class="flex items-center gap-2.5 sm:gap-3">
+            <div
+              class="hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/[0.03] border border-white/[0.08] text-xs"
+              title="Progres pertanyaan yang sudah ditandai dikuasai"
+            >
+              <span class="w-2 h-2 rounded-full bg-[#E11D2E] animate-pulse"></span>
+              <span id="nav-mastered-count" class="font-mono text-[#F5F5F5] font-semibold">0/50</span>
+              <span class="text-[#9A9A9F]">Dikuasai</span>
+            </div>
+
+            <a
+              href="#bank-soal"
+              class="group inline-flex items-center gap-1.5 px-3.5 sm:px-4 py-2 rounded-[10px] bg-[#E11D2E] hover:bg-[#FF2D3F] text-white text-xs sm:text-[13px] font-semibold transition-all shadow-[0_0_24px_rgba(225,29,46,0.4)] hover:shadow-[0_0_32px_rgba(255,45,63,0.6)]"
+            >
+              <span>Buka 50 Soal</span>
+              <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <!-- ================================================================
+             HERO SECTION + 3D PERSPECTIVE DASHBOARD MOCKUP
+             ================================================================ -->
+        <section id="top" class="relative z-10 pt-14 sm:pt-20 pb-12 sm:pb-20 px-4 sm:px-8">
+          <div class="max-w-[1100px] mx-auto text-center">
+            <!-- Top Badge -->
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/[0.1] shadow-[inset_0_1px_0_rgba(255,255,255,0.08)] mb-6">
+              <span class="px-2 py-0.5 rounded-full text-[10px] font-mono font-bold uppercase tracking-wider bg-[#E11D2E] text-white">
+                ENTRY LEVEL 0–3 TAHUN
+              </span>
+              <span class="text-xs text-[#D4D4D8] pr-1">
+                20 Pertanyaan HRD &amp; 30 Teknis Lapangan
+              </span>
+            </div>
+
+            <!-- Two-Tier Display Heading -->
+            <h1 class="font-display font-bold text-4xl sm:text-6xl lg:text-[68px] tracking-[-0.03em] leading-[1.06] max-w-4xl mx-auto">
+              <span class="block text-[#F5F5F5]">50 Pertanyaan Interview</span>
+              <span class="block text-[#9A9A9F] mt-1">K3 Migas &amp; Rumus Jawabnya.</span>
+            </h1>
+
+            <!-- Subtitle -->
+            <p class="mt-6 text-base sm:text-lg text-[#9A9A9F] max-w-2xl mx-auto leading-relaxed">
+              Klik pertanyaan mana saja untuk membuka struktur rumus menjawab (
+              <span class="text-[#F5F5F5] font-medium">PREP, PPF, STAR, DCA, AHLT, TBC</span>
+              ), kerangka jawaban lapangan yang siap disesuaikan, serta timer latihan 1–2 menit.
+            </p>
+
+            <!-- Hero CTAs -->
+            <div class="mt-8 sm:mt-10 flex flex-col sm:flex-row items-center justify-center gap-3.5">
+              <a
+                href="#bank-soal"
+                class="w-full sm:w-auto group inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-[12px] bg-[#E11D2E] hover:bg-[#FF2D3F] text-white text-sm font-semibold transition-all shadow-[0_0_32px_rgba(225,29,46,0.45)] hover:shadow-[0_0_42px_rgba(255,45,63,0.65)]"
+              >
+                <span>Mulai Jelajahi 50 Pertanyaan</span>
+                <svg class="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12 5 19 12 12 19" />
+                </svg>
+              </a>
+
+              <a
+                href="#arsitektur-rumus"
+                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-[12px] bg-white/[0.03] hover:bg-white/[0.06] border border-white/[0.12] hover:border-white/[0.24] text-[#F5F5F5] text-sm font-semibold transition-all hover:-translate-y-0.5"
+              >
+                <svg class="w-4 h-4 text-[#E11D2E]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="2" />
+                  <rect x="9" y="9" width="6" height="6" />
+                  <line x1="9" y1="1" x2="9" y2="4" />
+                  <line x1="15" y1="1" x2="15" y2="4" />
+                  <line x1="9" y1="20" x2="9" y2="23" />
+                  <line x1="15" y1="20" x2="15" y2="23" />
+                </svg>
+                <span>Pelajari 6 Rumus Menjawab</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- 3D Perspective Tilted Dashboard Preview Mockup -->
+          <div class="mt-12 sm:mt-16 max-w-[1060px] mx-auto" style="perspective: 1400px;">
+            <div
+              id="hero-3d-mockup"
+              class="relative rounded-[22px] bg-[#0B0B0C] border border-white/[0.12] shadow-[0_30px_90px_-20px_rgba(0,0,0,0.95),0_0_50px_-15px_rgba(225,29,46,0.22),inset_0_1px_0_rgba(255,255,255,0.1)] p-4 sm:p-6 transition-transform duration-200 ease-out bg-dot-grid"
+              style="transform: rotateX(11deg);"
+            >
+              <!-- Top App Window Bar -->
+              <div class="flex items-center justify-between pb-4 mb-5 border-b border-white/[0.07]">
+                <div class="flex items-center gap-2">
+                  <span class="w-2.5 h-2.5 rounded-full bg-[#E11D2E]/80"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-white/15"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-white/15"></span>
+                  <span class="ml-2 text-[11px] font-mono text-[#9A9A9F]">
+                    hse-interview-engine // simulator-k3-migas.html
+                  </span>
+                </div>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-mono bg-emerald-500/10 text-emerald-400 border border-emerald-500/25">
+                  READY FOR FIELD &amp; HRD
+                </span>
+              </div>
+
+              <!-- Live Metric Counters Row -->
+              <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mb-5">
+                <div class="p-4 rounded-[16px] bg-white/[0.025] border border-white/[0.07] text-left">
+                  <div class="text-[11px] font-mono uppercase tracking-wider text-[#9A9A9F]">
+                    Total Bank Soal
+                  </div>
+                  <div class="mt-1 font-display text-2xl sm:text-3xl font-bold text-[#F5F5F5]">
+                    <span class="counter-num" data-target="50">50</span>
+                    <span class="text-xs font-normal text-[#9A9A9F]">Soal</span>
+                  </div>
+                  <div class="mt-1 text-[11px] text-[#E11D2E] font-medium">100% Terstruktur</div>
+                </div>
+
+                <div class="p-4 rounded-[16px] bg-white/[0.025] border border-white/[0.07] text-left">
+                  <div class="text-[11px] font-mono uppercase tracking-wider text-[#9A9A9F]">
+                    Porsi HRD &amp; Sikap
+                  </div>
+                  <div class="mt-1 font-display text-2xl sm:text-3xl font-bold text-[#F5F5F5]">
+                    <span class="counter-num" data-target="20">20</span>
+                    <span class="text-xs font-normal text-[#9A9A9F]">No. 1–20</span>
+                  </div>
+                  <div class="mt-1 text-[11px] text-[#9A9A9F]">Motivasi &amp; Integritas</div>
+                </div>
+
+                <div class="p-4 rounded-[16px] bg-white/[0.025] border border-white/[0.07] text-left">
+                  <div class="text-[11px] font-mono uppercase tracking-wider text-[#9A9A9F]">
+                    User Lapangan HSE
+                  </div>
+                  <div class="mt-1 font-display text-2xl sm:text-3xl font-bold text-[#F5F5F5]">
+                    <span class="counter-num" data-target="30">30</span>
+                    <span class="text-xs font-normal text-[#9A9A9F]">No. 21–50</span>
+                  </div>
+                  <div class="mt-1 text-[11px] text-[#9A9A9F]">PTW, H2S, LOTO, JSA</div>
+                </div>
+
+                <div class="p-4 rounded-[16px] bg-white/[0.025] border border-white/[0.07] text-left">
+                  <div class="text-[11px] font-mono uppercase tracking-wider text-[#9A9A9F]">
+                    Progres Anda
+                  </div>
+                  <div id="hero-progress-percent" class="mt-1 font-display text-2xl sm:text-3xl font-bold text-[#E11D2E]">
+                    0%
+                  </div>
+                  <div id="hero-progress-sub" class="mt-1 text-[11px] text-[#9A9A9F]">
+                    0 dari 50 dikuasai
+                  </div>
+                </div>
+              </div>
+
+              <!-- Interactive Quick Preview Sample Inside Mockup -->
+              <a
+                href="#bank-soal"
+                onclick="jumpToQuestion(29)"
+                class="p-4 rounded-[16px] bg-[#070708] border border-white/[0.08] hover:border-[#E11D2E]/45 transition-all flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-left"
+              >
+                <div class="flex items-center gap-3">
+                  <span class="px-2.5 py-1 rounded-md bg-[#E11D2E]/15 border border-[#E11D2E]/35 text-[#FF5A68] font-mono text-xs font-bold shrink-0">
+                    #29 • DCA + AHLT
+                  </span>
+                  <span class="text-xs sm:text-sm text-[#F5F5F5] font-medium">
+                    “Apa itu H2S, bahayanya, dan apa yang Anda lakukan jika alarm H2S berbunyi?”
+                  </span>
+                </div>
+                <span class="inline-flex items-center gap-1 text-xs font-semibold text-[#E11D2E] shrink-0">
+                  Klik buka jawaban
+                  <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12" />
+                    <polyline points="12 5 19 12 12 19" />
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             STANDAR ACUAN INDUSTRI (HAIRLINE LOGO GRID)
+             ================================================================ -->
+        <section class="reveal-section relative z-10 py-10 px-4 sm:px-8 border-y border-white/[0.07] bg-[#060607]">
+          <div class="max-w-[1160px] mx-auto">
+            <p class="text-center text-[11px] font-mono uppercase tracking-[0.18em] text-[#9A9A9F] mb-6">
+              DISUSUN MENGACU PADA PRAKTIK &amp; STANDAR KESELAMATAN INDUSTRI MIGAS
+            </p>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 border-t border-l border-white/[0.08] rounded-[16px] overflow-hidden">
+              <div class="p-4 sm:p-5 border-r border-b border-white/[0.08] bg-white/[0.015] hover:bg-white/[0.035] transition-colors flex flex-col items-center justify-center text-center">
+                <span class="font-display font-bold text-sm sm:text-base tracking-tight text-[#F5F5F5]">PTW &amp; JSA</span>
+                <span class="text-[11px] text-[#9A9A9F] mt-0.5">Permit Control</span>
+              </div>
+              <div class="p-4 sm:p-5 border-r border-b border-white/[0.08] bg-white/[0.015] hover:bg-white/[0.035] transition-colors flex flex-col items-center justify-center text-center">
+                <span class="font-display font-bold text-sm sm:text-base tracking-tight text-[#F5F5F5]">HIRADC</span>
+                <span class="text-[11px] text-[#9A9A9F] mt-0.5">Risk Matrix</span>
+              </div>
+              <div class="p-4 sm:p-5 border-r border-b border-white/[0.08] bg-white/[0.015] hover:bg-white/[0.035] transition-colors flex flex-col items-center justify-center text-center">
+                <span class="font-display font-bold text-sm sm:text-base tracking-tight text-[#F5F5F5]">LOTO</span>
+                <span class="text-[11px] text-[#9A9A9F] mt-0.5">Energy Isolation</span>
+              </div>
+              <div class="p-4 sm:p-5 border-r border-b border-white/[0.08] bg-white/[0.015] hover:bg-white/[0.035] transition-colors flex flex-col items-center justify-center text-center">
+                <span class="font-display font-bold text-sm sm:text-base tracking-tight text-[#F5F5F5]">H2S &amp; GAS</span>
+                <span class="text-[11px] text-[#9A9A9F] mt-0.5">Confined Space</span>
+              </div>
+              <div class="p-4 sm:p-5 border-r border-b border-white/[0.08] bg-white/[0.015] hover:bg-white/[0.035] transition-colors flex flex-col items-center justify-center text-center">
+                <span class="font-display font-bold text-sm sm:text-base tracking-tight text-[#F5F5F5]">STOP WORK</span>
+                <span class="text-[11px] text-[#9A9A9F] mt-0.5">Safety Authority</span>
+              </div>
+              <div class="p-4 sm:p-5 border-r border-b border-white/[0.08] bg-white/[0.015] hover:bg-white/[0.035] transition-colors flex flex-col items-center justify-center text-center">
+                <span class="font-display font-bold text-sm sm:text-base tracking-tight text-[#F5F5F5]">ISO 45001</span>
+                <span class="text-[11px] text-[#9A9A9F] mt-0.5">HSE Management</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             ARSITEKTUR 6 RUMUS MENJAWAB (INTERACTIVE NODE HUB)
+             ================================================================ -->
+        <section id="arsitektur-rumus" class="reveal-section relative z-10 py-16 sm:py-24 px-4 sm:px-8">
+          <div class="max-w-[1160px] mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-mono uppercase tracking-wider bg-[#E11D2E]/10 text-[#FF5A68] border border-[#E11D2E]/25 mb-4">
+                Kerangka Berpikir Terstruktur
+              </span>
+              <h2 class="font-display font-bold text-3xl sm:text-5xl tracking-[-0.025em] leading-tight">
+                <span class="block text-[#F5F5F5]">Jangan Hafal Kata Per Kata.</span>
+                <span class="block text-[#9A9A9F]">Kuasai 6 Rumus Urutannya.</span>
+              </h2>
+              <p class="mt-4 text-sm sm:text-base text-[#9A9A9F]">
+                Pilih salah satu node rumus di bawah untuk melihat urutan langkahnya dan memfilter
+                pertanyaan yang menggunakan rumus tersebut.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+              <!-- Left 3 Formula Nodes -->
+              <div id="formula-hub-left" class="lg:col-span-4 space-y-3"></div>
+
+              <!-- Center Glowing Core Hub + Dashed Lines -->
+              <div class="lg:col-span-4 flex flex-col items-center justify-center py-6 relative">
+                <svg
+                  class="hidden lg:block absolute inset-0 w-full h-full pointer-events-none"
+                  viewBox="0 0 320 320"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <line x1="0" y1="55" x2="160" y2="160" stroke="rgba(225,29,46,0.35)" stroke-width="1.5" stroke-dasharray="5 5" />
+                  <line x1="0" y1="160" x2="160" y2="160" stroke="rgba(255,255,255,0.16)" stroke-width="1.5" stroke-dasharray="5 5" />
+                  <line x1="0" y1="265" x2="160" y2="160" stroke="rgba(225,29,46,0.35)" stroke-width="1.5" stroke-dasharray="5 5" />
+                  <line x1="320" y1="55" x2="160" y2="160" stroke="rgba(255,255,255,0.16)" stroke-width="1.5" stroke-dasharray="5 5" />
+                  <line x1="320" y1="160" x2="160" y2="160" stroke="rgba(225,29,46,0.45)" stroke-width="1.5" stroke-dasharray="5 5" />
+                  <line x1="320" y1="265" x2="160" y2="160" stroke="rgba(255,255,255,0.16)" stroke-width="1.5" stroke-dasharray="5 5" />
+                </svg>
+
+                <div
+                  id="formula-hub-center"
+                  class="relative z-10 w-full max-w-[295px] rounded-[24px] featured-border-card p-5 text-center shadow-[0_0_60px_-10px_rgba(225,29,46,0.45)] backdrop-blur-xl"
+                ></div>
+              </div>
+
+              <!-- Right 3 Formula Nodes -->
+              <div id="formula-hub-right" class="lg:col-span-4 space-y-3"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             LIMA ATURAN UMUM & CARA MEMAKAI
+             ================================================================ -->
+        <section id="aturan-emas" class="reveal-section relative z-10 py-10 sm:py-14 px-4 sm:px-8">
+          <div class="max-w-[1160px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <!-- 5 Golden Rules -->
+            <div class="p-6 sm:p-8 rounded-[24px] bg-white/[0.025] border border-white/[0.08] shadow-[inset_0_1px_0_rgba(255,255,255,0.06)] bg-dot-grid">
+              <div class="flex items-center gap-2.5 mb-5">
+                <div class="w-9 h-9 rounded-[11px] bg-[#E11D2E]/15 border border-[#E11D2E]/35 flex items-center justify-center">
+                  <svg class="w-4 h-4 text-[#E11D2E]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" />
+                    <line x1="12" y1="9" x2="12" y2="13" />
+                    <line x1="12" y1="17" x2="12.01" y2="17" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="font-display font-bold text-lg sm:text-xl text-[#F5F5F5]">
+                    Lima Aturan Umum Menjawab
+                  </h3>
+                  <p class="text-xs text-[#9A9A9F]">
+                    Prinsip wajib di setiap sesi interview HRD maupun User
+                  </p>
+                </div>
+              </div>
+              <ul id="golden-rules-list" class="space-y-3"></ul>
+            </div>
+
+            <!-- 4 Cara Memakai -->
+            <div class="p-6 sm:p-8 rounded-[24px] bg-white/[0.025] border border-white/[0.08] shadow-[inset_0_1px_0_rgba(255,255,255,0.06)] bg-dot-grid">
+              <div class="flex items-center gap-2.5 mb-5">
+                <div class="w-9 h-9 rounded-[11px] bg-white/[0.05] border border-white/[0.12] flex items-center justify-center">
+                  <svg class="w-4 h-4 text-[#F5F5F5]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="font-display font-bold text-lg sm:text-xl text-[#F5F5F5]">
+                    Cara Memakai Panduan Ini
+                  </h3>
+                  <p class="text-xs text-[#9A9A9F]">
+                    Kandidat K3 entry level &amp; operator K3 migas (0–3 tahun)
+                  </p>
+                </div>
+              </div>
+              <ul id="how-to-use-list" class="space-y-3"></ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             MAIN INTERACTIVE CORE: BANK 50 PERTANYAAN (KLIK BUKA KE BAWAH)
+             ================================================================ -->
+        <section id="bank-soal" class="reveal-section relative z-10 py-14 sm:py-20 px-4 sm:px-8">
+          <div class="max-w-[1160px] mx-auto">
+            <!-- Header -->
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+              <div>
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-mono uppercase tracking-wider bg-[#E11D2E]/10 text-[#FF5A68] border border-[#E11D2E]/25 mb-3">
+                  Interaktif • Klik Buka ke Bawah
+                </span>
+                <h2 class="font-display font-bold text-3xl sm:text-5xl tracking-[-0.025em] leading-tight">
+                  <span class="text-[#F5F5F5]">Bank 50 Pertanyaan</span>
+                  <span class="text-[#9A9A9F]">&amp; Cara Menjawabnya.</span>
+                </h2>
+              </div>
+
+              <!-- Progress Mini Card -->
+              <div class="p-3.5 rounded-[16px] bg-white/[0.03] border border-white/[0.08] min-w-[235px]">
+                <div class="flex items-center justify-between text-xs mb-1.5">
+                  <span class="text-[#9A9A9F]">Kesiapan Latihan</span>
+                  <span id="bank-progress-label" class="font-mono font-bold text-[#F5F5F5]">
+                    0 / 50 (0%)
+                  </span>
+                </div>
+                <div class="w-full h-1.5 rounded-full bg-white/[0.08] overflow-hidden">
+                  <div
+                    id="bank-progress-bar"
+                    class="h-full bg-[#E11D2E] transition-all duration-500 rounded-full"
+                    style="width: 0%"
+                  ></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Command Control Bar -->
+            <div class="p-4 sm:p-5 rounded-[22px] bg-[#0B0B0D] border border-white/[0.1] shadow-[0_20px_50px_rgba(0,0,0,0.6),inset_0_1px_0_rgba(255,255,255,0.06)] mb-6 space-y-4">
+              <!-- Row 1: Search & Mode Toggles -->
+              <div class="flex flex-col lg:flex-row gap-3">
+                <div class="relative flex-1">
+                  <svg class="w-4 h-4 text-[#9A9A9F] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8" />
+                    <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                  </svg>
+                  <input
+                    id="search-input"
+                    type="text"
+                    placeholder="Cari pertanyaan atau topik (misal: H2S, LOTO, PTW, gaji, kelemahan, JSA)..."
+                    aria-label="Cari pertanyaan interview"
+                    class="w-full pl-10 pr-12 py-2.5 rounded-[12px] bg-[#050505] border border-white/[0.1] focus:border-[#E11D2E] focus:outline-none text-sm text-[#F5F5F5] placeholder-[#9A9A9F]/70 transition-colors"
+                  />
+                  <button
+                    id="clear-search-btn"
+                    type="button"
+                    aria-label="Hapus pencarian"
+                    class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-[#9A9A9F] hover:text-white text-xs font-mono"
+                  >
+                    ✕
+                  </button>
+                </div>
+
+                <!-- Interactive Practice Tools -->
+                <div class="flex flex-wrap items-center gap-2">
+                  <button
+                    id="toggle-selftest-btn"
+                    type="button"
+                    class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-[11px] text-xs font-semibold border transition-all bg-white/[0.03] border-white/[0.1] text-[#D4D4D8] hover:border-white/[0.2]"
+                  >
+                    <span>Mode Uji Diri</span>
+                  </button>
+
+                  <button
+                    id="toggle-personalizer-btn"
+                    type="button"
+                    class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-[11px] text-xs font-semibold border transition-all bg-white/[0.03] border-white/[0.1] text-[#D4D4D8] hover:border-white/[0.2]"
+                  >
+                    <span class="text-[#E11D2E]">●</span>
+                    <span>Isi Kurung Siku</span>
+                  </button>
+
+                  <button
+                    id="expand-all-btn"
+                    type="button"
+                    class="px-3 py-2.5 rounded-[11px] text-xs font-medium bg-white/[0.03] border border-white/[0.1] text-[#9A9A9F] hover:text-white transition-colors"
+                  >
+                    Buka Semua
+                  </button>
+
+                  <button
+                    id="collapse-all-btn"
+                    type="button"
+                    class="px-3 py-2.5 rounded-[11px] text-xs font-medium bg-white/[0.03] border border-white/[0.1] text-[#9A9A9F] hover:text-white transition-colors"
+                  >
+                    Tutup Semua
+                  </button>
+                </div>
+              </div>
+
+              <!-- Optional Bracket Personalizer Drawer -->
+              <div
+                id="personalizer-drawer"
+                class="hidden p-4 rounded-[16px] bg-[#060608] border border-[#E11D2E]/30 space-y-3"
+              >
+                <div class="flex items-center justify-between">
+                  <span class="text-xs font-semibold text-[#F5F5F5]">
+                    Kustomisasi Otomatis Teks Kurung Siku <span class="text-[#FF6B78]">[...]</span>
+                  </span>
+                  <button
+                    id="reset-profile-btn"
+                    type="button"
+                    class="text-[11px] text-[#9A9A9F] hover:text-white"
+                  >
+                    Reset isian
+                  </button>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
+                  <input
+                    id="prof-status"
+                    type="text"
+                    placeholder="Status (misal: fresh graduate)"
+                    class="px-3 py-2 rounded-lg bg-white/[0.03] border border-white/[0.1] text-xs text-white placeholder-[#9A9A9F]/60 focus:border-[#E11D2E] focus:outline-none"
+                  />
+                  <input
+                    id="prof-jurusan"
+                    type="text"
+                    placeholder="Jurusan (misal: Teknik K3)"
+                    class="px-3 py-2 rounded-lg bg-white/[0.03] border border-white/[0.1] text-xs text-white placeholder-[#9A9A9F]/60 focus:border-[#E11D2E] focus:outline-none"
+                  />
+                  <input
+                    id="prof-sertifikasi"
+                    type="text"
+                    placeholder="Sertifikasi (misal: AK3U Kemnaker)"
+                    class="px-3 py-2 rounded-lg bg-white/[0.03] border border-white/[0.1] text-xs text-white placeholder-[#9A9A9F]/60 focus:border-[#E11D2E] focus:outline-none"
+                  />
+                  <input
+                    id="prof-perusahaan"
+                    type="text"
+                    placeholder="Proyek/Bidang perusahaan target"
+                    class="px-3 py-2 rounded-lg bg-white/[0.03] border border-white/[0.1] text-xs text-white placeholder-[#9A9A9F]/60 focus:border-[#E11D2E] focus:outline-none"
+                  />
+                </div>
+              </div>
+
+              <!-- Row 2: Category Tabs & Formula Filter Pills -->
+              <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 pt-2 border-t border-white/[0.06]">
+                <div id="category-tabs" class="flex flex-wrap items-center gap-1.5"></div>
+                <div id="formula-filter-pills" class="flex flex-wrap items-center gap-1.5"></div>
+              </div>
+            </div>
+
+            <!-- Accordion Questions List Container -->
+            <div id="questions-container" class="space-y-3"></div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             PENUTUP: ROADMAP LATIHAN 7 HARI
+             ================================================================ -->
+        <section
+          id="roadmap-7-hari"
+          class="reveal-section relative z-10 py-16 sm:py-20 px-4 sm:px-8 border-t border-white/[0.07] bg-[#060607]"
+        >
+          <div class="max-w-[1160px] mx-auto">
+            <div class="max-w-2xl mb-10">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-mono uppercase tracking-wider bg-white/[0.05] text-[#D4D4D8] border border-white/[0.1] mb-3">
+                Penutup: Cara Berlatih
+              </span>
+              <h2 class="font-display font-bold text-3xl sm:text-4xl tracking-[-0.025em]">
+                <span class="text-[#F5F5F5]">Rencana Latihan 7 Hari</span>
+                <span class="text-[#9A9A9F]">Menuju Hari Interview.</span>
+              </h2>
+            </div>
+
+            <div id="roadmap-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4"></div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             3-TIER PERSIAPAN KARIER K3 (CARD TENGAH GLOW)
+             ================================================================ -->
+        <section class="reveal-section relative z-10 py-16 sm:py-24 px-4 sm:px-8 border-t border-white/[0.07]">
+          <div class="max-w-[1120px] mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+              <h2 class="font-display font-bold text-3xl sm:text-5xl tracking-[-0.025em]">
+                <span class="block text-[#F5F5F5]">Pilih Mode Persiapan</span>
+                <span class="block text-[#9A9A9F]">Sesuai Target Rekrutmen Anda.</span>
+              </h2>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
+              <!-- Card 1 -->
+              <div class="p-6 sm:p-8 rounded-[24px] bg-white/[0.025] border border-white/[0.08] shadow-[inset_0_1px_0_rgba(255,255,255,0.06)] flex flex-col justify-between bg-dot-grid">
+                <div>
+                  <div class="text-xs font-mono uppercase tracking-wider text-[#9A9A9F]">
+                    MODE MANDIRI
+                  </div>
+                  <h3 class="font-display text-2xl font-bold text-[#F5F5F5] mt-1">
+                    Web Interactive Bank
+                  </h3>
+                  <div class="mt-4 flex items-baseline gap-1">
+                    <span class="font-display text-4xl font-bold text-white">Gratis</span>
+                    <span class="text-xs text-[#9A9A9F]">/ akses penuh</span>
+                  </div>
+                  <p class="mt-3 text-xs sm:text-sm text-[#9A9A9F] leading-relaxed">
+                    Seluruh 50 pertanyaan HRD &amp; lapangan lengkap dengan 6 rumus menjawab dan
+                    timer latihan mandiri.
+                  </p>
+                  <ul class="mt-6 space-y-2.5 text-xs sm:text-sm text-[#D4D4D8]">
+                    <li class="flex items-center gap-2">
+                      <span class="text-[#E11D2E] font-bold">✓</span>
+                      <span>50 Pertanyaan &amp; Kerangka Jawaban</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <span class="text-[#E11D2E] font-bold">✓</span>
+                      <span>Filter Rumus PREP, STAR, DCA, AHLT</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <span class="text-[#E11D2E] font-bold">✓</span>
+                      <span>Mode Uji Diri &amp; Stopwatch 2 Menit</span>
+                    </li>
+                  </ul>
+                </div>
+
+                <a
+                  href="#bank-soal"
+                  class="mt-8 block text-center w-full py-3 px-4 rounded-[12px] bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.12] text-sm font-semibold text-white transition-all"
+                >
+                  Mulai Latihan Sekarang
+                </a>
+              </div>
+
+              <!-- Card 2 (Featured Crimson Glow) -->
+              <div class="relative p-6 sm:p-8 rounded-[24px] featured-border-card shadow-[0_0_70px_-15px_rgba(225,29,46,0.45)] flex flex-col justify-between bg-dot-grid">
+                <div>
+                  <div class="flex items-center justify-between">
+                    <span class="text-xs font-mono uppercase tracking-wider text-[#FF6B78]">
+                      K3 CAREER ACCELERATOR
+                    </span>
+                    <span class="px-2.5 py-0.5 rounded-full text-[10px] font-mono font-bold bg-[#E11D2E] text-white">
+                      REKOMENDASI
+                    </span>
+                  </div>
+                  <h3 class="font-display text-2xl font-bold text-white mt-1">
+                    Kustomisasi Jawaban Pro
+                  </h3>
+                  <div class="mt-4 flex items-baseline gap-1">
+                    <span class="font-display text-4xl font-bold text-white">Siap Pakai</span>
+                    <span class="text-xs text-[#D4D4D8]">/ personalisasi instan</span>
+                  </div>
+                  <p class="mt-3 text-xs sm:text-sm text-[#D4D4D8] leading-relaxed">
+                    Isi profil pendidikan, sertifikasi (AK3U/Migas), dan perusahaan target untuk
+                    mengganti kurung siku secara otomatis.
+                  </p>
+                  <ul class="mt-6 space-y-2.5 text-xs sm:text-sm text-[#F5F5F5]">
+                    <li class="flex items-center gap-2">
+                      <span class="text-[#FF2D3F] font-bold">✓</span>
+                      <span>Semua fitur Web Interactive Bank</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <span class="text-[#FF2D3F] font-bold">✓</span>
+                      <span>Pengisian Otomatis Kurung Siku [...]</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <span class="text-[#FF2D3F] font-bold">✓</span>
+                      <span>Salin Kerangka Jawaban 1-Klik</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <span class="text-[#FF2D3F] font-bold">✓</span>
+                      <span>Pelacak Penguasaan 50 Soal Tersimpan</span>
+                    </li>
+                  </ul>
+                </div>
+
+                <button
+                  type="button"
+                  onclick="activatePersonalizerFromCard()"
+                  class="mt-8 w-full py-3.5 px-4 rounded-[12px] bg-[#E11D2E] hover:bg-[#FF2D3F] text-white text-sm font-semibold transition-all shadow-[0_0_30px_rgba(225,29,46,0.5)]"
+                >
+                  Aktifkan Kustomisasi Jawaban →
+                </button>
+              </div>
+
+              <!-- Card 3 -->
+              <div class="p-6 sm:p-8 rounded-[24px] bg-white/[0.025] border border-white/[0.08] shadow-[inset_0_1px_0_rgba(255,255,255,0.06)] flex flex-col justify-between bg-dot-grid">
+                <div>
+                  <div class="text-xs font-mono uppercase tracking-wider text-[#9A9A9F]">
+                    SIMULASI TEKANAN
+                  </div>
+                  <h3 class="font-display text-2xl font-bold text-[#F5F5F5] mt-1">
+                    Mock Interview Mode
+                  </h3>
+                  <div class="mt-4 flex items-baseline gap-1">
+                    <span class="font-display text-4xl font-bold text-white">02:00</span>
+                    <span class="text-xs text-[#9A9A9F]">/ batas waktu per soal</span>
+                  </div>
+                  <p class="mt-3 text-xs sm:text-sm text-[#9A9A9F] leading-relaxed">
+                    Uji ketahanan mental menjawab pertanyaan lanjutan acak seperti “kenapa
+                    begitu?” dan skenario darurat H2S.
+                  </p>
+                  <ul class="mt-6 space-y-2.5 text-xs sm:text-sm text-[#D4D4D8]">
+                    <li class="flex items-center gap-2">
+                      <span class="text-[#E11D2E] font-bold">✓</span>
+                      <span>Sembunyikan Contoh Jawaban Otomatis</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <span class="text-[#E11D2E] font-bold">✓</span>
+                      <span>Stopwatch Evaluasi Durasi 1–2 Menit</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <span class="text-[#E11D2E] font-bold">✓</span>
+                      <span>Uji Urutan Rumus AHLT &amp; DCA</span>
+                    </li>
+                  </ul>
+                </div>
+
+                <button
+                  type="button"
+                  onclick="openSimModal()"
+                  class="mt-8 w-full py-3 px-4 rounded-[12px] bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.12] text-sm font-semibold text-white transition-all"
+                >
+                  Lihat Panduan Simulasi
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- ================================================================
+           FOOTER
+           ================================================================ -->
+      <footer class="relative z-10 py-8 px-4 sm:px-8 border-t border-white/[0.08] bg-[#050505]">
+        <div class="max-w-[1160px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#9A9A9F]">
+          <div class="flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-[#E11D2E]"></span>
+            <span>
+              <strong class="text-[#F5F5F5]">HSEPREP MIGAS</strong> • 50 Pertanyaan Interview K3
+              Level Entry (0–3 Tahun)
+            </span>
+          </div>
+
+          <div class="flex items-center gap-4">
+            <button
+              id="footer-reset-btn"
+              type="button"
+              onclick="resetAllMastered()"
+              class="hidden hover:text-[#FF5A68] transition-colors"
+            >
+              Reset Progres
+            </button>
+            <span>Safety First • Zero Incident Mindset</span>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Accessible Info Modal (No alert/confirm used) -->
+  <div
+    id="sim-modal"
+    class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm items-center justify-center p-4"
+    onclick="closeSimModal()"
+  >
+    <div
+      class="max-w-md w-full p-6 rounded-[22px] bg-[#0E0E11] border border-white/[0.14] shadow-[0_25px_70px_rgba(0,0,0,0.9)]"
+      onclick="event.stopPropagation()"
+    >
+      <div class="flex items-center justify-between mb-3">
+        <span class="text-xs font-mono uppercase tracking-wider text-[#E11D2E]">
+          PANDUAN SIMULASI
+        </span>
+        <button
+          type="button"
+          onclick="closeSimModal()"
+          aria-label="Tutup modal"
+          class="p-1 rounded-lg text-[#9A9A9F] hover:text-white"
+        >
+          ✕
+        </button>
+      </div>
+      <h3 class="font-display text-xl font-bold text-[#F5F5F5] mb-2">
+        Checklist Sesi Mock Interview Mandiri
+      </h3>
+      <p class="text-sm text-[#D4D4D8] leading-relaxed mb-5">
+        Aktifkan <strong>Mode Uji Diri</strong> dan gunakan <strong>Stopwatch 02:00</strong> pada
+        setiap kartu pertanyaan. Minta rekan Anda mengacak 5 nomor soal HRD dan 5 nomor soal User
+        Lapangan tanpa melihat layar, lalu beri pertanyaan lanjutan seperti <em>“kenapa begitu?”</em>.
+      </p>
+      <button
+        type="button"
+        onclick="startSelfTestFromModal()"
+        class="w-full py-2.5 px-4 rounded-[10px] bg-[#E11D2E] hover:bg-[#FF2D3F] text-white text-xs font-semibold transition-all"
+      >
+        Aktifkan Mode Uji Diri Sekarang
+      </button>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       COMPLETE INTERACTIVE APPLICATION LOGIC (VANILLA JS - ZERO BUILD ERROR)
+       ====================================================================== -->
+  <script>
+    const FORMULAS = [
+      {
+        code: 'PREP',
+        name: 'Poin, Reason, Example, Poin ulang',
+        usage: 'Pertanyaan opini dan motivasi',
+        steps: [
+          { label: 'Poin', desc: 'Jawab langsung inti pertanyaan di kalimat pertama' },
+          { label: 'Reason', desc: 'Berikan alasan logis atau prinsip yang mendasari' },
+          { label: 'Example', desc: 'Sertakan contoh nyata atau bukti singkat' },
+          { label: 'Poin Ulang', desc: 'Tutup dengan menegaskan kembali kesimpulan utama' }
+        ]
+      },
+      {
+        code: 'PPF',
+        name: 'Present, Past, Future',
+        usage: 'Perkenalan diri',
+        steps: [
+          { label: 'Present', desc: 'Kondisi, status, dan fokus keahlian saat ini' },
+          { label: 'Past', desc: 'Latar belakang pendidikan, magang, atau pengalaman relevan' },
+          { label: 'Future', desc: 'Arah kontribusi dan target berkembang di K3 migas' }
+        ]
+      },
+      {
+        code: 'STAR',
+        name: 'Situasi, Tugas, Aksi, Hasil',
+        usage: 'Pertanyaan pengalaman dan perilaku',
+        steps: [
+          { label: 'Situasi', desc: 'Konteks kejadian singkat dan pihak yang terlibat' },
+          { label: 'Tugas', desc: 'Tanggung jawab atau peran spesifik Anda' },
+          { label: 'Aksi', desc: 'Langkah nyata yang Anda ambil untuk menyelesaikan masalah' },
+          { label: 'Hasil', desc: 'Dampak akhir dan pelajaran keselamatan yang dipetik' }
+        ]
+      },
+      {
+        code: 'DCA',
+        name: 'Definisi, Contoh lapangan, Aksi saya',
+        usage: 'Pertanyaan pengetahuan teknis',
+        steps: [
+          { label: 'Definisi', desc: 'Jelaskan pengertian atau prinsip teknis secara ringkas' },
+          { label: 'Contoh Lapangan', desc: 'Berikan ilustrasi penerapan nyata di area migas' },
+          { label: 'Aksi Saya', desc: 'Sebutkan peran konkret Anda sebagai K3 entry level' }
+        ]
+      },
+      {
+        code: 'AHLT',
+        name: 'Amankan, Hentikan, Laporkan, Tindak lanjut',
+        usage: 'Skenario darurat dan pelanggaran',
+        steps: [
+          { label: 'Amankan', desc: 'Prioritaskan keselamatan manusia dan evakuasi area' },
+          { label: 'Hentikan', desc: 'Hentikan pekerjaan atau sumber bahaya secara aman' },
+          { label: 'Laporkan', desc: 'Eskalasi ke supervisor, control room, atau tim darurat' },
+          { label: 'Tindak Lanjut', desc: 'Dokumentasi, investigasi akar masalah, dan verifikasi' }
+        ]
+      },
+      {
+        code: 'TBC',
+        name: 'Tahu, Belum tahu, Cari tahu',
+        usage: 'Pertanyaan di luar pengetahuanmu',
+        steps: [
+          { label: 'Tahu', desc: 'Sebutkan prinsip dasar yang sudah Anda pahami dengan yakin' },
+          { label: 'Belum Tahu', desc: 'Akui secara jujur bagian spesifik yang belum diketahui' },
+          { label: 'Cari Tahu', desc: 'Jelaskan cara memverifikasi lewat SOP perusahaan/atasan' }
+        ]
+      }
+    ];
+
+    const GOLDEN_RULES = [
+      'Jawab dalam satu sampai dua menit. Berhenti setelah selesai.',
+      'Pada skenario bahaya, keselamatan orang selalu disebut lebih dulu.',
+      'Jujur. Pewawancara berpengalaman akan menggali detail sampai ceritamu teruji.',
+      'Rujuk prosedur perusahaan dan atasan yang berwenang, jangan terdengar bertindak sendiri.',
+      'Kalau tidak tahu, pakai TBC. Menebak di bidang keselamatan lebih berbahaya daripada mengaku belum tahu.'
+    ];
+
+    const HOW_TO_USE = [
+      'Baca rumus menjawab di bawah, lalu kenali rumus yang dipakai tiap pertanyaan.',
+      'Baca contoh jawaban sebagai kerangka. Bagian dalam kurung siku seperti [jurusan] atau [pengalamanmu] harus kamu ganti dengan kisahmu sendiri.',
+      'Latihan dengan suara sendiri. Jangan menghafal kata per kata, hafalkan urutannya.',
+      'Selalu cek prosedur dan standar perusahaan tempat kamu melamar. Contoh jawaban teknis berisi prinsip umum, dan angka batas atau istilah spesifik bisa berbeda antar perusahaan.'
+    ];
+
+    const TRAINING_ROADMAP = [
+      {
+        day: 'HARI 1 – 3',
+        title: 'Kuasai Rumus & Bagian HRD (1–20)',
+        desc: 'Pelajari 6 rumus dan jawab pertanyaan HRD (1 sampai 20) dengan suara lantang. Ganti semua teks dalam kurung siku dengan kisahmu sendiri.'
+      },
+      {
+        day: 'HARI 4 – 7',
+        title: 'Bedah Teknis Lapangan Per Kelompok (21–50)',
+        desc: 'Pelajari Bagian B per kelompok: pengetahuan dasar (21–25), izin & pekerjaan berisiko (26–32), analisis risiko & insiden (33–37), dan skenario darurat (38–50).'
+      },
+      {
+        day: 'SIMULASI WAKTU',
+        title: 'Rekam & Pangkas Jawaban (1–2 Menit)',
+        desc: 'Dengarkan ulang rekaman suaramu dan pangkas kalimat yang berputar-putar. Target durasi ideal adalah satu sampai dua menit per jawaban.'
+      },
+      {
+        day: 'UJI TEKANAN',
+        title: 'Latihan Acak & Pertanyaan Lanjutan',
+        desc: 'Minta teman atau komunitas menanyakan pertanyaan secara acak, termasuk pertanyaan lanjutan seperti "kenapa begitu?" dan "contohnya?".'
+      },
+      {
+        day: 'FINAL CHECK',
+        title: 'Verifikasi ke Prosedur & Sumber Resmi',
+        desc: 'Sebelum interview, bandingkan jawaban teknis dengan prosedur perusahaan target, standar yang berlaku, dan materi pelatihan resmi yang kamu ikuti.'
+      }
+    ];
+
+    const QUESTIONS_DATA = [
+      // BAGIAN A: PERTANYAAN HRD (1 - 20)
+      {
+        id: 1,
+        section: 'HRD',
+        group: 'Motivasi & Profil',
+        question: 'Perkenalkan diri Anda.',
+        formulas: ['PPF'],
+        answer:
+          '"Saat ini saya [status: lulusan atau operator] di bidang [jurusan atau bidang kerja]. Sebelumnya saya [latar singkat: kuliah, praktikum, magang, atau pekerjaan terakhir] dan di sana saya terbiasa dengan [hal relevan: prosedur, peralatan, disiplin kerja]. Ke depan saya ingin berkembang di K3 migas karena [alasan singkat], dan saya siap belajar dari awal di lapangan."',
+        note: null
+      },
+      {
+        id: 2,
+        section: 'HRD',
+        group: 'Motivasi & Profil',
+        question: 'Kenapa Anda tertarik bekerja di K3 migas?',
+        formulas: ['PREP'],
+        answer:
+          '"Saya tertarik karena K3 di industri migas punya peran yang nyata. Risikonya tinggi, jadi pekerjaan keselamatan menentukan apakah orang pulang dengan selamat. Contohnya [momen yang membuatmu sadar pentingnya keselamatan]. Karena itu saya ingin berkarier di bidang ini, dan saya sudah mempersiapkan diri lewat [pelatihan, belajar mandiri, atau latihan dokumen]."',
+        note: null
+      },
+      {
+        id: 3,
+        section: 'HRD',
+        group: 'Motivasi & Profil',
+        question: 'Kenapa Anda melamar ke perusahaan kami?',
+        formulas: ['PREP'],
+        answer:
+          '"Dari informasi resmi perusahaan, saya melihat bahwa [bidang usaha atau proyek yang kamu temukan] dan perusahaan menaruh perhatian pada [kebijakan K3 atau nilai yang tertulis di situs resmi]. Itu sejalan dengan tujuan saya. Saya ingin berkontribusi sambil belajar dari sistem yang sudah berjalan."',
+        note: 'Siapkan riset dari situs resmi perusahaan sebelum interview, dan sebut hal yang benar-benar kamu temukan.'
+      },
+      {
+        id: 4,
+        section: 'HRD',
+        group: 'Karakter & Integritas',
+        question: 'Apa kelebihan dan kelemahan Anda?',
+        formulas: ['PREP'],
+        answer:
+          '"Kelebihan saya [sifat relevan, misalnya teliti atau disiplin], contohnya [bukti singkat]. Kelemahan saya [kelemahan nyata yang tidak fatal untuk K3, misalnya terlalu detail sehingga lambat atau kurang percaya diri berbicara di depan banyak orang]. Untuk memperbaikinya saya [langkah nyata yang sedang dilakukan]."',
+        note: 'Hindari kelemahan yang bertabrakan dengan inti K3, seperti sering meremehkan aturan.'
+      },
+      {
+        id: 5,
+        section: 'HRD',
+        group: 'Motivasi & Profil',
+        question: 'Di mana Anda melihat diri Anda lima tahun lagi?',
+        formulas: ['PREP'],
+        answer:
+          '"Dalam lima tahun saya ingin menjadi tenaga K3 yang dipercaya menangani area atau pekerjaan sendiri, dan sedang menempuh jenjang berikutnya. Untuk sampai ke sana, tahun-tahun awal saya fokus belajar di lapangan, memahami prosedur, dan membangun rekam jejak yang bersih. Saya melihat perusahaan ini sebagai tempat yang memungkinkan itu."',
+        note: null
+      },
+      {
+        id: 6,
+        section: 'HRD',
+        group: 'Kesiapan Kerja',
+        question: 'Apakah Anda siap ditempatkan di lokasi terpencil, lepas pantai, atau jadwal rotasi?',
+        formulas: ['PREP'],
+        answer:
+          '"Siap. Saya memahami pekerjaan di sektor ini sering berarti penempatan jauh dan jadwal bergilir. Saya sudah membicarakannya dengan [keluarga atau pihak terkait] dan menyiapkan [hal praktis]. Kalau ada kondisi khusus yang perlu dipertimbangkan, saya sampaikan sekarang agar jelas sejak awal."',
+        note: 'Jawab sesuai kondisimu yang sebenarnya. Kalau belum siap penuh, sebutkan batasannya dengan jujur.'
+      },
+      {
+        id: 7,
+        section: 'HRD',
+        group: 'Kesiapan Kerja',
+        question: 'Berapa ekspektasi gaji Anda?',
+        formulas: ['PREP'],
+        answer:
+          '"Dari riset saya untuk posisi dan lokasi ini, kisaran total kompensasi yang wajar adalah [rentang]. Saya terbuka membahas komponennya, termasuk fasilitas yang ditanggung perusahaan, dan menyesuaikan dengan struktur yang berlaku."',
+        note: 'Siapkan rentang dari data pasar, bukan dari kebutuhan pribadi.'
+      },
+      {
+        id: 8,
+        section: 'HRD',
+        group: 'Motivasi & Profil',
+        question: 'Kenapa kami harus memilih Anda dibanding kandidat lain?',
+        formulas: ['PREP'],
+        answer:
+          '"Ada tiga hal yang saya bawa. Pertama, dasar pengetahuan K3 yang sudah saya persiapkan lewat [sertifikasi, pelatihan, atau latihan dokumen]. Kedua, sikap disiplin terhadap prosedur, contohnya [bukti singkat]. Ketiga, kesiapan belajar dan ditempatkan sesuai kebutuhan. Saya tidak mengklaim paling berpengalaman, tetapi saya yakin bisa cepat menjadi orang yang bisa diandalkan."',
+        note: null
+      },
+      {
+        id: 9,
+        section: 'HRD',
+        group: 'Karakter & Integritas',
+        question: 'Ceritakan konflik dengan rekan kerja dan cara Anda menyelesaikannya.',
+        formulas: ['STAR'],
+        answer:
+          '"[Situasi: kejadian singkat dan siapa yang terlibat.] Tugas saya waktu itu [peranmu]. Saya memilih bicara langsung dan pribadi lebih dulu, mendengarkan sudut pandangnya, lalu menyepakati cara kerja yang sama-sama bisa dijalankan. [Hasil: apa yang berubah.] Pelajarannya, kejelasan peran dan komunikasi sejak awal mencegah konflik berulang."',
+        note: null
+      },
+      {
+        id: 10,
+        section: 'HRD',
+        group: 'Karakter & Integritas',
+        question: 'Bagaimana jika atasan meminta Anda melakukan sesuatu yang melanggar prosedur keselamatan?',
+        formulas: ['AHLT'],
+        answer:
+          '"Saya tidak akan melaksanakannya, dan saya menyampaikannya dengan sopan. Saya jelaskan risiko spesifiknya, lalu menawarkan opsi yang aman agar pekerjaan tetap bisa jalan, misalnya [contoh opsi]. Kalau tetap dipaksakan, saya hentikan bagian yang berisiko, dokumentasikan secara tertulis, dan eskalasi lewat jalur resmi perusahaan."',
+        note: null
+      },
+      {
+        id: 11,
+        section: 'HRD',
+        group: 'Kesiapan Kerja',
+        question: 'Bagaimana Anda bekerja di bawah tekanan atau jam kerja panjang?',
+        formulas: ['STAR'],
+        answer:
+          '"[Situasi: periode padat, misalnya ujian, proyek akhir, atau pekerjaan.] Saya menyusun prioritas berdasarkan risiko dan tenggat, membagi pekerjaan menjadi langkah kecil, dan menjaga tidur serta makan supaya tetap fokus. [Hasil.] Saya juga paham kelelahan adalah faktor risiko keselamatan, jadi kalau beban berlebihan saya sampaikan lebih awal."',
+        note: null
+      },
+      {
+        id: 12,
+        section: 'HRD',
+        group: 'Karakter & Integritas',
+        question: 'Ceritakan kegagalan atau kesalahan terbesar Anda.',
+        formulas: ['STAR'],
+        answer:
+          '"[Situasi dan kesalahan, disebut apa adanya tanpa menyalahkan orang lain.] Saya mengakuinya kepada pihak terkait, memperbaiki [langkah], dan mencatat pelajarannya. Sejak itu saya menerapkan [kebiasaan baru, misalnya pengecekan ganda]. Hasilnya kesalahan serupa tidak terulang."',
+        note: null
+      },
+      {
+        id: 13,
+        section: 'HRD',
+        group: 'Motivasi & Profil',
+        question: 'Ada jeda setelah lulus atau pekerjaan terakhir. Apa yang Anda lakukan selama itu?',
+        formulas: ['PREP'],
+        answer:
+          '"Setelah [lulus atau pekerjaan terakhir], saya menghabiskan waktu untuk [fakta jujur dan singkat]. Selama itu saya juga [kegiatan produktif: belajar K3, ikut pelatihan, menyusun JSA dan HIRADC dari studi kasus, atau kegiatan lain yang benar-benar kamu lakukan]. Sekarang saya siap penuh untuk bekerja."',
+        note: 'Jangan mengarang kegiatan.'
+      },
+      {
+        id: 14,
+        section: 'HRD',
+        group: 'Kesiapan Kerja',
+        question: 'Bagaimana cara Anda mempelajari hal baru dengan cepat?',
+        formulas: ['STAR'],
+        answer:
+          '"[Situasi: hal baru yang pernah kamu pelajari.] Saya mulai dari pedoman resmi, bertanya kepada orang yang berpengalaman dengan pertanyaan yang sudah saya siapkan, lalu mempraktikkannya dan meminta koreksi. [Hasil.] Pola ini yang akan saya pakai di lapangan."',
+        note: null
+      },
+      {
+        id: 15,
+        section: 'HRD',
+        group: 'Kesiapan Kerja',
+        question: 'Bagaimana Anda menentukan prioritas saat banyak pekerjaan datang bersamaan?',
+        formulas: ['PREP'],
+        answer:
+          '"Saya mengurutkan berdasarkan risiko dan dampaknya. Hal yang mengancam keselamatan orang saya kerjakan lebih dulu, disusul tenggat dan ketergantungan antar pekerjaan. Contohnya [situasi singkat]. Kalau prioritasnya bertabrakan, saya konfirmasi ke atasan supaya keputusannya jelas."',
+        note: null
+      },
+      {
+        id: 16,
+        section: 'HRD',
+        group: 'Karakter & Integritas',
+        question: 'Anda lebih nyaman bekerja dalam tim atau mandiri?',
+        formulas: ['PREP'],
+        answer:
+          '"Keduanya penting dan saya bisa menjalankan keduanya. Tugas yang butuh ketelitian, seperti menyusun dokumen, saya kerjakan mandiri. Pekerjaan lapangan menuntut kerja tim dan komunikasi yang jelas, contohnya [pengalaman singkat]. Di K3, orang lain bergantung pada informasi yang saya sampaikan, jadi komunikasi tim menjadi inti pekerjaan."',
+        note: null
+      },
+      {
+        id: 17,
+        section: 'HRD',
+        group: 'Karakter & Integritas',
+        question: 'Pernahkah Anda menerima kritik? Bagaimana respons Anda?',
+        formulas: ['STAR'],
+        answer:
+          '"[Situasi: kritik yang diterima dan dari siapa.] Saya mendengarkan sampai selesai, menanyakan contoh spesifik supaya saya paham, lalu memperbaiki [tindakan]. [Hasil.] Saya melihat kritik sebagai data untuk berkembang, apalagi di bidang yang taruhannya keselamatan."',
+        note: null
+      },
+      {
+        id: 18,
+        section: 'HRD',
+        group: 'Motivasi & Profil',
+        question: 'Apa yang Anda ketahui tentang perusahaan kami?',
+        formulas: ['DCA'],
+        answer:
+          '"Perusahaan ini bergerak di [bidang usaha] dan mengerjakan [proyek atau wilayah yang kamu temukan]. Di situs resminya tercantum komitmen terhadap [kebijakan K3, lingkungan, atau nilai perusahaan]. Untuk posisi ini, peran saya terkait [fungsi K3 yang relevan]."',
+        note: 'Pakai hanya informasi dari sumber resmi atau pemberitaan yang bisa kamu pertanggungjawabkan.'
+      },
+      {
+        id: 19,
+        section: 'HRD',
+        group: 'Kesiapan Kerja',
+        question: 'Apakah Anda siap menjalani pemeriksaan kesehatan, tes narkoba, dan disiplin aturan yang ketat?',
+        formulas: ['PREP'],
+        answer:
+          '"Siap. Industri berisiko tinggi seperti migas membutuhkan pekerja yang sehat dan bebas dari pengaruh zat. Aturan disiplin itu melindungi saya dan rekan kerja. Saya memahami bahwa pelanggaran terhadap aturan ini bisa berakibat serius, dan saya siap mematuhinya."',
+        note: null
+      },
+      {
+        id: 20,
+        section: 'HRD',
+        group: 'Motivasi & Profil',
+        question: 'Apakah Anda punya pertanyaan untuk kami?',
+        formulas: ['TBC'],
+        answer:
+          'Siapkan dua atau tiga pertanyaan, misalnya: "Seperti apa gambaran tugas pada bulan pertama?", "Pelatihan atau induksi apa yang diberikan kepada tenaga baru?", "Apa yang paling diharapkan dari orang K3 yang baru bergabung?"',
+        note: 'Gunakan pendekatan TBC (versi bertanya). Hindari bertanya soal gaji dan libur sebagai pertanyaan pertama.'
+      },
+
+      // BAGIAN B: PERTANYAAN USER LAPANGAN (21 - 50)
+      {
+        id: 21,
+        section: 'User Lapangan',
+        group: 'Pengetahuan Dasar (21–25)',
+        question: 'Apa itu K3 dan apa bedanya dengan HSE?',
+        formulas: ['DCA'],
+        answer:
+          '"K3 adalah Keselamatan dan Kesehatan Kerja, yaitu upaya melindungi pekerja dari kecelakaan dan penyakit akibat kerja. HSE adalah Health, Safety, and Environment, jadi cakupannya ditambah perlindungan lingkungan. Di lapangan contohnya, selain memastikan pekerja memakai APD, kita juga memastikan tidak ada tumpahan yang mencemari tanah. Peran saya mengenali bahaya, mengingatkan, dan melaporkan."',
+        note: null
+      },
+      {
+        id: 22,
+        section: 'User Lapangan',
+        group: 'Pengetahuan Dasar (21–25)',
+        question: 'Apa bedanya bahaya dan risiko?',
+        formulas: ['DCA'],
+        answer:
+          '"Bahaya adalah sesuatu yang berpotensi menimbulkan kerugian, misalnya pipa bertekanan atau permukaan licin. Risiko adalah gabungan seberapa mungkin kejadiannya terjadi dan seberapa parah dampaknya. Pipa bertekanan itu bahaya. Risikonya naik kalau pipa korosi dan banyak orang bekerja di dekatnya. Dengan menilai risiko, kita menentukan mana yang ditangani lebih dulu."',
+        note: null
+      },
+      {
+        id: 23,
+        section: 'User Lapangan',
+        group: 'Pengetahuan Dasar (21–25)',
+        question: 'Jelaskan hierarki pengendalian bahaya.',
+        formulas: ['DCA'],
+        answer:
+          '"Urutan dari yang paling efektif: eliminasi (hilangkan bahayanya), substitusi (ganti dengan yang lebih aman), rekayasa teknik (pengaman fisik atau ventilasi), administratif (prosedur, izin kerja, pelatihan, rambu), dan APD sebagai lapisan terakhir. Contohnya untuk kebisingan: kurangi sumbernya atau pasang peredam lebih dulu, baru pakai ear plug. Saya akan mencari pengendalian paling atas yang praktis sebelum mengandalkan APD."',
+        note: null
+      },
+      {
+        id: 24,
+        section: 'User Lapangan',
+        group: 'Pengetahuan Dasar (21–25)',
+        question: 'Jelaskan segitiga api dan cara memadamkan api.',
+        formulas: ['DCA'],
+        answer:
+          '"Api membutuhkan bahan bakar, oksigen, dan panas. Dalam penjelasan lebih lengkap ditambah reaksi berantai. Memadamkan berarti menghilangkan salah satunya: mendinginkan untuk menurunkan panas, mengisolasi atau menyingkirkan bahan bakar, menutup untuk membatasi oksigen, atau memutus reaksi berantai. Contohnya di area kerja panas, kita menyingkirkan bahan mudah terbakar dan menyiapkan alat pemadam sebelum mulai."',
+        note: null
+      },
+      {
+        id: 25,
+        section: 'User Lapangan',
+        group: 'Pengetahuan Dasar (21–25)',
+        question: 'Jenis APAR apa saja dan bagaimana cara memakainya?',
+        formulas: ['DCA'],
+        answer:
+          '"APAR dipilih sesuai jenis api, misalnya api bahan padat, cairan atau gas mudah terbakar, dan api listrik. Pembagian kelas bisa berbeda antar standar, jadi saya mengikuti standar perusahaan. Cara pakai dengan PASS: tarik pin pengaman, arahkan nozzle ke pangkal api, tekan handle, sapukan ke kiri dan kanan. Sebelum itu saya memastikan evakuasi dan alarm sudah berjalan, dan saya berdiri dengan jalur keluar di belakang saya."',
+        note: null
+      },
+      {
+        id: 26,
+        section: 'User Lapangan',
+        group: 'Izin & Pekerjaan Berisiko (26–32)',
+        question: 'Apa itu Permit to Work (PTW) dan kapan diperlukan?',
+        formulas: ['DCA'],
+        answer:
+          '"PTW adalah sistem izin tertulis untuk pekerjaan berisiko, supaya bahaya dinilai dan pengendaliannya disepakati sebelum pekerjaan dimulai. Biasanya dipakai untuk pekerjaan panas, ruang terbatas, ketinggian, penggalian, dan pekerjaan yang butuh isolasi energi. Isinya mencakup lingkup pekerjaan, bahaya, pengendalian, persetujuan pemohon dan penerbit, masa berlaku, dan penutupan izin. Peran saya memastikan kondisi di lapangan sesuai isi izin sebelum pekerjaan jalan."',
+        note: null
+      },
+      {
+        id: 27,
+        section: 'User Lapangan',
+        group: 'Izin & Pekerjaan Berisiko (26–32)',
+        question: 'Bagaimana langkah aman melakukan pekerjaan panas (hot work)?',
+        formulas: ['DCA'],
+        answer:
+          '"Pekerjaan panas, seperti pengelasan atau pemotongan, menghasilkan percikan dan panas yang bisa menyulut bahan mudah terbakar. Langkah amannya: ada izin kerja, area diuji bebas gas mudah terbakar, bahan mudah terbakar disingkirkan atau ditutup, alat pemadam siap, ada penjaga api (fire watch), dan pekerja memakai APD yang sesuai. Setelah selesai, area tetap dipantau sesuai ketentuan perusahaan karena bara bisa muncul belakangan."',
+        note: null
+      },
+      {
+        id: 28,
+        section: 'User Lapangan',
+        group: 'Izin & Pekerjaan Berisiko (26–32)',
+        question: 'Apa bahaya ruang terbatas (confined space) dan bagaimana mengendalikannya?',
+        formulas: ['DCA'],
+        answer:
+          '"Bahaya utamanya atmosfer: oksigen kurang atau berlebih, gas mudah terbakar, dan gas beracun. Ada juga bahaya terjebak, panas, dan energi yang masih aktif. Pengendaliannya: izin masuk, isolasi energi dan aliran, ventilasi, pengukuran atmosfer sebelum dan selama pekerjaan, penjaga di luar (attendant) yang selalu berkomunikasi dengan pekerja di dalam, dan rencana penyelamatan. Penjaga tidak boleh masuk untuk menolong tanpa peralatan dan kewenangan yang tepat."',
+        note: null
+      },
+      {
+        id: 29,
+        section: 'User Lapangan',
+        group: 'Izin & Pekerjaan Berisiko (26–32)',
+        question: 'Apa itu H2S, bahayanya, dan apa yang Anda lakukan jika alarm H2S berbunyi?',
+        formulas: ['DCA', 'AHLT'],
+        answer:
+          '"H2S atau hidrogen sulfida adalah gas beracun yang juga mudah terbakar dan lebih berat dari udara. Pada konsentrasi rendah baunya seperti telur busuk, tetapi pada konsentrasi tinggi dapat melumpuhkan indra penciuman, jadi bau tidak bisa dijadikan patokan. Kalau alarm berbunyi, saya menahan napas dan menjauh ke arah yang aman sesuai arah angin dan prosedur, menuju titik kumpul, lalu melapor. Saya tidak kembali untuk menolong tanpa alat bantu pernapasan dan kewenangan."',
+        note: null
+      },
+      {
+        id: 30,
+        section: 'User Lapangan',
+        group: 'Izin & Pekerjaan Berisiko (26–32)',
+        question: 'Bagaimana mengendalikan risiko bekerja di ketinggian?',
+        formulas: ['DCA'],
+        answer:
+          '"Risikonya jatuh dan benda jatuh. Pengendaliannya mengikuti hierarki: hindari bekerja di ketinggian kalau bisa, pakai pengaman kolektif seperti pagar pengaman dan platform kerja yang layak, lalu pakai full body harness dengan titik jangkar yang kuat. Sebelumnya peralatan diinspeksi, pekerja kompeten, ada izin kerja, dan ada rencana penyelamatan. Batas ketinggian yang dianggap berisiko mengikuti peraturan dan standar perusahaan."',
+        note: null
+      },
+      {
+        id: 31,
+        section: 'User Lapangan',
+        group: 'Izin & Pekerjaan Berisiko (26–32)',
+        question: 'Apa itu LOTO dan kenapa penting?',
+        formulas: ['DCA'],
+        answer:
+          '"LOTO adalah Lock Out Tag Out, yaitu isolasi sumber energi saat perawatan supaya peralatan tidak menyala tiba-tiba. Langkahnya: identifikasi semua sumber energi, matikan, isolasi, pasang kunci dan tanda, lepaskan energi sisa, lalu verifikasi bahwa peralatan benar-benar mati. Setiap pekerja memasang kuncinya sendiri dan hanya pemiliknya yang membuka. Ini penting karena banyak kecelakaan serius terjadi saat peralatan hidup mendadak."',
+        note: null
+      },
+      {
+        id: 32,
+        section: 'User Lapangan',
+        group: 'Izin & Pekerjaan Berisiko (26–32)',
+        question: 'Jelaskan langkah menyusun Job Safety Analysis (JSA).',
+        formulas: ['DCA'],
+        answer:
+          '"JSA menguraikan satu pekerjaan menjadi langkah-langkah, lalu menganalisis bahaya dan pengendalian pada tiap langkah. Urutannya: pilih pekerjaan, pecah menjadi langkah berurutan, identifikasi bahaya di tiap langkah, tentukan pengendalian dan penanggung jawab, komunikasikan ke seluruh pelaksana, lalu tinjau ulang kalau kondisi berubah. Saya ikut menyusun dengan melibatkan orang yang mengerjakan pekerjaannya, karena mereka paling tahu kondisi lapangan."',
+        note: null
+      },
+      {
+        id: 33,
+        section: 'User Lapangan',
+        group: 'Analisis Risiko & Insiden (33–37)',
+        question: 'Apa perbedaan JSA dan HIRADC?',
+        formulas: ['DCA'],
+        answer:
+          '"HIRADC mencakup identifikasi bahaya, penilaian risiko, dan penentuan pengendalian untuk aktivitas atau area secara lebih luas, dan sering memakai matriks risiko. JSA lebih rinci pada satu pekerjaan tertentu, langkah demi langkah. Keduanya saling melengkapi: HIRADC memberi gambaran umum risiko, JSA dipakai tepat sebelum pekerjaan spesifik dimulai."',
+        note: null
+      },
+      {
+        id: 34,
+        section: 'User Lapangan',
+        group: 'Analisis Risiko & Insiden (33–37)',
+        question: 'Apa itu matriks risiko dan bagaimana cara membacanya?',
+        formulas: ['DCA'],
+        answer:
+          '"Matriks risiko mengalikan tingkat kemungkinan dengan tingkat keparahan untuk menghasilkan peringkat risiko, misalnya rendah, sedang, tinggi, atau sangat tinggi. Hasilnya menentukan tindakan: risiko tinggi tidak boleh dikerjakan sebelum dikendalikan, sedangkan risiko rendah dipantau. Skala dan batas setiap kelompok berbeda antar perusahaan, jadi saya mengikuti matriks yang berlaku di tempat kerja."',
+        note: null
+      },
+      {
+        id: 35,
+        section: 'User Lapangan',
+        group: 'Analisis Risiko & Insiden (33–37)',
+        question: 'Apa itu near miss dan kenapa harus dilaporkan?',
+        formulas: ['DCA'],
+        answer:
+          '"Near miss adalah kejadian nyaris celaka yang tidak menimbulkan cedera atau kerusakan, tetapi berpotensi. Contohnya benda jatuh dari ketinggian dan tidak mengenai siapa pun. Pelaporannya penting karena itu peringatan gratis: penyebabnya bisa diperbaiki sebelum ada korban. Peran saya mendorong pelaporan tanpa menyalahkan orang, supaya pekerja tidak takut melapor."',
+        note: null
+      },
+      {
+        id: 36,
+        section: 'User Lapangan',
+        group: 'Analisis Risiko & Insiden (33–37)',
+        question: 'Bagaimana tahapan investigasi insiden?',
+        formulas: ['DCA'],
+        answer:
+          '"Mulai dari mengamankan lokasi dan orang, lalu mengumpulkan fakta: foto, dokumen, kondisi peralatan, dan keterangan saksi. Setelah itu menganalisis akar masalah dengan metode seperti 5 Why atau fishbone, menyusun rekomendasi, menindaklanjuti sampai tuntas, dan membagikan pelajarannya. Fokusnya sistem dan penyebab, bukan mencari siapa yang salah. Di level saya, tugasnya membantu mengumpulkan fakta dengan akurat dan melaporkannya sesuai prosedur."',
+        note: null
+      },
+      {
+        id: 37,
+        section: 'User Lapangan',
+        group: 'Analisis Risiko & Insiden (33–37)',
+        question: 'Apa itu LTIFR dan bagaimana cara menghitungnya?',
+        formulas: ['DCA'],
+        answer:
+          '"LTIFR adalah Lost Time Injury Frequency Rate, indikator seberapa sering terjadi cedera yang menyebabkan hilangnya hari kerja. Rumus umumnya: jumlah kejadian LTI dikali 1.000.000, dibagi total jam kerja. Faktor pengali bisa berbeda antar perusahaan atau standar, jadi saya mengikuti definisi perusahaan. Angka ini dipakai untuk membandingkan kinerja keselamatan dari waktu ke waktu."',
+        note: null
+      },
+      {
+        id: 38,
+        section: 'User Lapangan',
+        group: 'Skenario & Operasional (38–50)',
+        question: 'Apa itu toolbox meeting dan apa isinya?',
+        formulas: ['DCA'],
+        answer:
+          '"Toolbox meeting adalah pertemuan singkat sebelum kerja untuk menyamakan pemahaman. Isinya: pekerjaan hari itu, bahaya dan pengendaliannya, pembagian peran, kondisi cuaca atau area, dan prosedur darurat. Saya memastikan pekerja diberi kesempatan bertanya, kehadiran dicatat, dan pesan keselamatannya spesifik pada pekerjaan hari itu, tidak berupa nasihat umum."',
+        note: null
+      },
+      {
+        id: 39,
+        section: 'User Lapangan',
+        group: 'Skenario & Operasional (38–50)',
+        question: 'Apa itu Stop Work Authority dan kapan Anda menggunakannya?',
+        formulas: ['DCA', 'AHLT'],
+        answer:
+          '"Stop Work Authority adalah hak dan kewajiban setiap pekerja untuk menghentikan pekerjaan yang tidak aman. Saya menggunakannya ketika ada kondisi yang bisa langsung mencelakai orang, misalnya izin kerja tidak sesuai kondisi lapangan atau alarm gas aktif. Caranya: sampaikan dengan tenang dan spesifik, amankan area, laporkan ke atasan, dan pekerjaan baru dilanjutkan setelah kondisinya dinyatakan aman."',
+        note: null
+      },
+      {
+        id: 40,
+        section: 'User Lapangan',
+        group: 'Skenario & Operasional (38–50)',
+        question: 'Anda melihat pekerja tidak memakai APD. Apa yang Anda lakukan?',
+        formulas: ['AHLT'],
+        answer:
+          '"Saya mendekat dan menghentikan pekerjaan yang berisiko dengan sopan, lalu menjelaskan risikonya secara spesifik. Saya memastikan APD tersedia dan sesuai ukuran, karena kadang penyebabnya APD tidak ada atau tidak nyaman. Pekerjaan dilanjutkan setelah APD dipakai. Kalau berulang, saya laporkan ke atasan dan tindak lanjuti dengan pengarahan atau pelatihan sesuai prosedur."',
+        note: null
+      },
+      {
+        id: 41,
+        section: 'User Lapangan',
+        group: 'Skenario & Operasional (38–50)',
+        question: 'Anda mencium bau gas atau mendengar alarm gas di area kerja. Apa tindakan Anda?',
+        formulas: ['AHLT'],
+        answer:
+          '"Saya menghentikan pekerjaan dan menjauhkan sumber penyulut sejauh aman, mengajak orang di sekitar menuju titik kumpul dengan memperhatikan arah angin, lalu melaporkan ke control room atau atasan dan mengaktifkan alarm sesuai prosedur. Saya tidak mencoba menutup kebocoran tanpa kewenangan dan APD yang tepat. Setelah itu saya membantu menghitung orang di titik kumpul dan menunggu arahan tim tanggap darurat."',
+        note: null
+      },
+      {
+        id: 42,
+        section: 'User Lapangan',
+        group: 'Skenario & Operasional (38–50)',
+        question: 'Ada tumpahan cairan kimia atau minyak di area kerja. Apa yang Anda lakukan?',
+        formulas: ['AHLT'],
+        answer:
+          '"Saya mengamankan orang dan membatasi area, mengidentifikasi zatnya lewat label dan lembar data keselamatan, lalu memastikan tidak ada sumber penyulut dan memakai APD yang sesuai. Kalau aman, saya batasi penyebarannya dengan spill kit. Setelah itu saya melapor sesuai prosedur, membersihkan dengan cara yang benar, dan menangani limbahnya sebagai limbah yang sesuai jenisnya. Kejadian dicatat untuk mencari penyebabnya."',
+        note: null
+      },
+      {
+        id: 43,
+        section: 'User Lapangan',
+        group: 'Skenario & Operasional (38–50)',
+        question: 'Rekan kerja Anda cedera di lapangan. Apa langkah Anda?',
+        formulas: ['AHLT'],
+        answer:
+          '"Pertama, saya memastikan area aman bagi saya dan orang lain supaya tidak ada korban tambahan. Lalu saya memanggil bantuan dan tim tanggap darurat sesuai prosedur. Saya memberikan pertolongan pertama sesuai kemampuan dan pelatihan yang saya punya, dan tidak memindahkan korban dengan dugaan cedera serius kalau tidak perlu. Setelah itu saya melaporkan kejadian dan membantu informasi untuk investigasi."',
+        note: null
+      },
+      {
+        id: 44,
+        section: 'User Lapangan',
+        group: 'Skenario & Operasional (38–50)',
+        question: 'Alarm gas berbunyi saat pekerjaan panas sedang berlangsung. Apa tindakan Anda?',
+        formulas: ['AHLT'],
+        answer:
+          '"Saya langsung menghentikan pekerjaan panas dan mengamankan sumber percikan. Orang di area dievakuasi ke titik kumpul sesuai arah angin, lalu saya melaporkan ke supervisor dan control room. Izin kerja ditangguhkan sampai area diperiksa dan dinyatakan aman oleh pihak yang berwenang. Pekerjaan tidak dilanjutkan hanya karena alarmnya berhenti."',
+        note: null
+      },
+      {
+        id: 45,
+        section: 'User Lapangan',
+        group: 'Skenario & Operasional (38–50)',
+        question: 'Apa itu SDS dan informasi apa yang paling penting untuk Anda?',
+        formulas: ['DCA'],
+        answer:
+          '"SDS adalah Safety Data Sheet atau lembar data keselamatan bahan kimia, yang umumnya terdiri dari 16 bagian. Bagian yang paling sering saya pakai: identifikasi bahaya, penanganan dan penyimpanan, tindakan pertolongan pertama, tindakan pemadaman kebakaran, penanganan tumpahan, dan APD yang direkomendasikan. Sebelum bekerja dengan bahan kimia, saya membaca SDS-nya dan memastikan pekerja tahu isinya."',
+        note: null
+      },
+      {
+        id: 46,
+        section: 'User Lapangan',
+        group: 'Skenario & Operasional (38–50)',
+        question: 'Bagaimana Anda melakukan inspeksi dan menjaga housekeeping?',
+        formulas: ['DCA'],
+        answer:
+          '"Inspeksi dilakukan berkala memakai daftar periksa: kondisi peralatan, jalur evakuasi, APAR, kerapian, dan kepatuhan pekerja. Temuan dicatat dengan foto, diberi tingkat prioritas, penanggung jawab, dan tenggat, lalu diverifikasi sampai ditutup. Housekeeping yang baik mencegah tersandung, terpeleset, dan terhalangnya jalur darurat. Saya membiasakan menutup temuan dengan bukti, bukan hanya mencatatnya."',
+        note: null
+      },
+      {
+        id: 47,
+        section: 'User Lapangan',
+        group: 'Skenario & Operasional (38–50)',
+        question: 'Apa itu Management of Change (MOC) dan kenapa perlu?',
+        formulas: ['DCA'],
+        answer:
+          '"MOC adalah proses mengelola perubahan pada peralatan, proses, prosedur, atau personel agar risikonya dinilai sebelum perubahan diterapkan. Perlu karena perubahan yang tampak kecil bisa menimbulkan bahaya baru. Prosesnya biasanya meliputi pengajuan, penilaian risiko, persetujuan, komunikasi ke pihak terkait, dan dokumentasi. Peran saya memastikan perubahan di lapangan tidak berjalan tanpa melalui proses ini."',
+        note: null
+      },
+      {
+        id: 48,
+        section: 'User Lapangan',
+        group: 'Skenario & Operasional (38–50)',
+        question: 'Apa itu SIMOPS dan kenapa perlu dikoordinasikan?',
+        formulas: ['DCA', 'TBC'],
+        answer:
+          '"SIMOPS atau simultaneous operations adalah beberapa pekerjaan yang berlangsung bersamaan di area yang sama atau berdekatan, dan bisa saling mempengaruhi. Contohnya pekerjaan panas di dekat pekerjaan yang berpotensi melepas gas. Karena itu perlu koordinasi, misalnya lewat pertemuan koordinasi dan pembatasan pekerjaan yang tidak boleh berjalan bersamaan. Kalau pertanyaannya sampai detail matriks yang dipakai perusahaan ini, saya belum tahu rinciannya dan akan mempelajarinya dari prosedur yang berlaku."',
+        note: 'Menggabungkan DCA (penjelasan prinsip) dan TBC (mengakui batas detail matriks spesifik perusahaan).'
+      },
+      {
+        id: 49,
+        section: 'User Lapangan',
+        group: 'Skenario & Operasional (38–50)',
+        question: 'Bagaimana pengelolaan limbah B3 secara dasar?',
+        formulas: ['DCA'],
+        answer:
+          '"Limbah B3 adalah limbah berbahaya dan beracun, seperti sisa oli, bahan kimia, dan kain terkontaminasi. Langkah dasarnya: identifikasi jenisnya, pisahkan sesuai karakteristik, simpan di tempat penyimpanan sementara yang sesuai dengan label dan wadah yang benar, catat jumlahnya, dan serahkan pengangkutan serta pengolahan kepada pihak yang berizin. Saya memastikan tidak ada pencampuran dan tidak ada pembuangan sembarangan."',
+        note: null
+      },
+      {
+        id: 50,
+        section: 'User Lapangan',
+        group: 'Skenario & Operasional (38–50)',
+        question: 'Apa yang Anda lakukan ketika alarm darurat berbunyi?',
+        formulas: ['AHLT'],
+        answer:
+          '"Saya menghentikan pekerjaan dan mengamankan peralatan hanya kalau itu aman dilakukan dalam hitungan detik. Lalu saya mengikuti jalur evakuasi ke titik kumpul, tidak memakai lift kalau itu ketentuannya, dan tidak kembali untuk mengambil barang. Di titik kumpul saya melapor kehadiran dan menunggu arahan. Sebelumnya saya sudah mengenali lokasi titik kumpul dan jalur keluar dari induksi dan inspeksi area."',
+        note: null
+      }
+    ];
+
+    /* ======================================================================
+       APPLICATION STATE
+       ====================================================================== */
+    const state = {
+      openIds: new Set([1]),
+      masteredIds: new Set(),
+      revealedSelfTestIds: new Set(),
+      searchQuery: '',
+      activeSection: 'ALL',
+      activeFormula: 'ALL',
+      selectedHubFormula: 'AHLT',
+      selfTestMode: false,
+      showPersonalizer: false,
+      profile: {
+        status: '',
+        jurusan: '',
+        sertifikasi: '',
+        perusahaan: ''
+      },
+      timers: {} // { [id]: { seconds: number, running: boolean } }
+    };
+
+    try {
+      const saved = localStorage.getItem('k3_migas_mastered_html_v1');
+      if (saved) {
+        state.masteredIds = new Set(JSON.parse(saved));
+      }
+    } catch (e) {}
+
+    function saveMastered() {
+      try {
+        localStorage.setItem('k3_migas_mastered_html_v1', JSON.stringify(Array.from(state.masteredIds)));
+      } catch (e) {}
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function formatAnswerHtml(text) {
+      let result = text;
+      if (state.profile.status.trim()) {
+        result = result.replace(/\[status: lulusan atau operator\]/gi, state.profile.status.trim());
+      }
+      if (state.profile.jurusan.trim()) {
+        result = result.replace(/\[jurusan atau bidang kerja\]/gi, state.profile.jurusan.trim());
+      }
+      if (state.profile.sertifikasi.trim()) {
+        result = result.replace(/\[sertifikasi, pelatihan, atau latihan dokumen\]/gi, state.profile.sertifikasi.trim());
+      }
+      if (state.profile.perusahaan.trim()) {
+        result = result.replace(/\[bidang usaha atau proyek yang kamu temukan\]/gi, state.profile.perusahaan.trim());
+      }
+
+      const parts = result.split(/(\[[^\]]+\])/g);
+      return parts
+        .map((part) => {
+          if (part.startsWith('[') && part.endsWith(']')) {
+            return `<span title="Ganti bagian dalam kurung siku ini dengan kisah atau data Anda sendiri" class="inline-flex items-center px-2 py-0.5 mx-0.5 rounded-md text-[13px] font-medium bg-[#E11D2E]/15 text-[#FF6B78] border border-[#E11D2E]/35">${escapeHtml(part)}</span>`;
+          }
+          return escapeHtml(part);
+        })
+        .join('');
+    }
+
+    function getFilteredQuestions() {
+      return QUESTIONS_DATA.filter((q) => {
+        if (state.activeSection === 'HRD' && q.section !== 'HRD') return false;
+        if (state.activeSection === 'User Lapangan' && q.section !== 'User Lapangan') return false;
+        if (state.activeSection === 'MASTERED' && !state.masteredIds.has(q.id)) return false;
+        if (state.activeSection === 'UNMASTERED' && state.masteredIds.has(q.id)) return false;
+
+        if (state.activeFormula !== 'ALL' && !q.formulas.includes(state.activeFormula)) return false;
+
+        if (state.searchQuery.trim() !== '') {
+          const needle = state.searchQuery.toLowerCase();
+          const inQ = q.question.toLowerCase().includes(needle);
+          const inA = q.answer.toLowerCase().includes(needle);
+          const inG = q.group.toLowerCase().includes(needle);
+          const inF = q.formulas.some((f) => f.toLowerCase().includes(needle));
+          const inNum = String(q.id) === needle.replace('#', '');
+          return inQ || inA || inG || inF || inNum;
+        }
+        return true;
+      });
+    }
+
+    function updateProgressUI() {
+      const count = state.masteredIds.size;
+      const pct = Math.round((count / QUESTIONS_DATA.length) * 100);
+
+      const navCount = document.getElementById('nav-mastered-count');
+      if (navCount) navCount.textContent = `${count}/50`;
+
+      const heroPct = document.getElementById('hero-progress-percent');
+      if (heroPct) heroPct.textContent = `${pct}%`;
+
+      const heroSub = document.getElementById('hero-progress-sub');
+      if (heroSub) heroSub.textContent = `${count} dari 50 dikuasai`;
+
+      const bankLabel = document.getElementById('bank-progress-label');
+      if (bankLabel) bankLabel.textContent = `${count} / 50 (${pct}%)`;
+
+      const bankBar = document.getElementById('bank-progress-bar');
+      if (bankBar) bankBar.style.width = `${pct}%`;
+
+      const footerReset = document.getElementById('footer-reset-btn');
+      if (footerReset) {
+        if (count > 0) {
+          footerReset.classList.remove('hidden');
+          footerReset.textContent = `Reset Progres (${count}/50)`;
+        } else {
+          footerReset.classList.add('hidden');
+        }
+      }
+    }
+
+    function renderStaticLists() {
+      const rulesEl = document.getElementById('golden-rules-list');
+      if (rulesEl) {
+        rulesEl.innerHTML = GOLDEN_RULES.map(
+          (rule, i) => `
+          <li class="flex items-start gap-3 p-3 rounded-[14px] bg-[#070708]/80 border border-white/[0.06]">
+            <span class="w-6 h-6 rounded-lg bg-[#E11D2E]/20 text-[#FF5A68] font-mono text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">
+              0${i + 1}
+            </span>
+            <span class="text-xs sm:text-sm text-[#E5E5E7] leading-relaxed">${escapeHtml(rule)}</span>
+          </li>
+        `
+        ).join('');
+      }
+
+      const howEl = document.getElementById('how-to-use-list');
+      if (howEl) {
+        howEl.innerHTML = HOW_TO_USE.map(
+          (step, i) => `
+          <li class="flex items-start gap-3 p-3 rounded-[14px] bg-[#070708]/80 border border-white/[0.06]">
+            <span class="w-6 h-6 rounded-lg bg-white/[0.07] text-[#F5F5F5] font-mono text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">
+              ${i + 1}
+            </span>
+            <span class="text-xs sm:text-sm text-[#D4D4D8] leading-relaxed">${escapeHtml(step)}</span>
+          </li>
+        `
+        ).join('');
+      }
+
+      const roadmapEl = document.getElementById('roadmap-grid');
+      if (roadmapEl) {
+        roadmapEl.innerHTML = TRAINING_ROADMAP.map(
+          (step, idx) => `
+          <div class="p-5 rounded-[20px] bg-white/[0.025] border border-white/[0.08] hover:border-[#E11D2E]/40 transition-all hover:-translate-y-1 shadow-[inset_0_1px_0_rgba(255,255,255,0.06)] flex flex-col justify-between bg-dot-grid">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-[10px] font-mono font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-[#E11D2E]/15 text-[#FF5A68] border border-[#E11D2E]/30">
+                  ${escapeHtml(step.day)}
+                </span>
+                <span class="font-mono text-xs text-[#9A9A9F]">0${idx + 1}</span>
+              </div>
+              <h3 class="font-display font-bold text-base text-[#F5F5F5] leading-snug mb-2">
+                ${escapeHtml(step.title)}
+              </h3>
+              <p class="text-xs leading-relaxed text-[#9A9A9F]">${escapeHtml(step.desc)}</p>
+            </div>
+          </div>
+        `
+        ).join('');
+      }
+    }
+
+    function renderFormulaHub() {
+      const leftContainer = document.getElementById('formula-hub-left');
+      const rightContainer = document.getElementById('formula-hub-right');
+      const centerContainer = document.getElementById('formula-hub-center');
+
+      const renderNodeBtn = (formula) => {
+        const active = state.selectedHubFormula === formula.code;
+        return `
+          <button
+            type="button"
+            onclick="selectHubFormula('${formula.code}')"
+            class="w-full text-left p-4 rounded-[18px] border transition-all bg-dot-grid ${
+              active
+                ? 'bg-[#111114] border-[#E11D2E]/60 shadow-[0_0_30px_-8px_rgba(225,29,46,0.4)] -translate-y-0.5'
+                : 'bg-white/[0.025] border-white/[0.08] hover:border-white/[0.18]'
+            }"
+          >
+            <div class="flex items-center justify-between mb-1">
+              <span class="font-mono text-sm font-bold ${active ? 'text-[#FF2D3F]' : 'text-[#F5F5F5]'}">
+                ${formula.code}
+              </span>
+              <span class="text-[11px] text-[#9A9A9F]">${escapeHtml(formula.usage)}</span>
+            </div>
+            <div class="text-xs sm:text-[13px] font-medium text-[#D4D4D8]">
+              ${escapeHtml(formula.name)}
+            </div>
+          </button>
+        `;
+      };
+
+      if (leftContainer) {
+        leftContainer.innerHTML = FORMULAS.slice(0, 3).map(renderNodeBtn).join('');
+      }
+      if (rightContainer) {
+        rightContainer.innerHTML = FORMULAS.slice(3, 6).map(renderNodeBtn).join('');
+      }
+
+      const activeHub = FORMULAS.find((f) => f.code === state.selectedHubFormula) || FORMULAS[4];
+      if (centerContainer) {
+        centerContainer.innerHTML = `
+          <div class="w-12 h-12 mx-auto rounded-2xl bg-[#E11D2E] flex items-center justify-center shadow-[0_0_30px_rgba(225,29,46,0.75)] mb-3">
+            <svg class="w-6 h-6 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="2" />
+              <path d="M16.24 7.76a6 6 0 0 1 0 8.49m-8.48-.01a6 6 0 0 1 0-8.49m11.31-2.82a10 10 0 0 1 0 14.14m-14.14 0a10 10 0 0 1 0-14.14" />
+            </svg>
+          </div>
+          <div class="text-[10px] font-mono uppercase tracking-[0.16em] text-[#FF6B78]">
+            RUMUS AKTIF TERPILIH
+          </div>
+          <div class="font-display text-2xl font-bold text-white mt-0.5">${activeHub.code}</div>
+          <div class="text-xs text-[#D4D4D8] mt-1">${escapeHtml(activeHub.name)}</div>
+
+          <div class="mt-4 space-y-1.5 text-left">
+            ${activeHub.steps
+              .map(
+                (s, idx) => `
+              <div class="px-2.5 py-1.5 rounded-lg bg-black/50 border border-white/[0.07] text-[11px] flex items-start gap-2">
+                <span class="font-mono font-bold text-[#E11D2E]">${idx + 1}.</span>
+                <span class="text-[#E5E5E7]"><strong>${escapeHtml(s.label)}:</strong> ${escapeHtml(s.desc)}</span>
+              </div>
+            `
+              )
+              .join('')}
+          </div>
+
+          <a
+            href="#bank-soal"
+            onclick="filterByFormula('${activeHub.code}')"
+            class="mt-4 w-full py-2.5 px-3 rounded-[10px] bg-[#E11D2E] hover:bg-[#FF2D3F] text-white text-xs font-semibold transition-all flex items-center justify-center gap-1.5"
+          >
+            <span>Lihat Soal Rumus ${activeHub.code}</span>
+            <span>→</span>
+          </a>
+        `;
+      }
+    }
+
+    function renderFilterControls() {
+      const tabsEl = document.getElementById('category-tabs');
+      const pillsEl = document.getElementById('formula-filter-pills');
+
+      const tabs = [
+        { id: 'ALL', label: 'Semua (50)' },
+        { id: 'HRD', label: 'Bagian A: HRD (1–20)' },
+        { id: 'User Lapangan', label: 'Bagian B: User Lapangan (21–50)' },
+        { id: 'UNMASTERED', label: `Belum Dikuasai (${50 - state.masteredIds.size})` },
+        { id: 'MASTERED', label: `Dikuasai (${state.masteredIds.size})` }
+      ];
+
+      if (tabsEl) {
+        tabsEl.innerHTML = tabs
+          .map(
+            (t) => `
+          <button
+            type="button"
+            onclick="setSectionFilter('${t.id}')"
+            class="px-3 py-1.5 rounded-lg text-xs font-medium transition-all ${
+              state.activeSection === t.id
+                ? 'bg-[#E11D2E] text-white shadow-[0_0_16px_rgba(225,29,46,0.4)]'
+                : 'bg-white/[0.03] text-[#9A9A9F] hover:text-[#F5F5F5] hover:bg-white/[0.06]'
+            }"
+          >
+            ${t.label}
+          </button>
+        `
+          )
+          .join('');
+      }
+
+      if (pillsEl) {
+        const codes = ['ALL', 'PREP', 'PPF', 'STAR', 'DCA', 'AHLT', 'TBC'];
+        pillsEl.innerHTML =
+          `<span class="text-[11px] font-mono text-[#9A9A9F] mr-1">Rumus:</span>` +
+          codes
+            .map(
+              (c) => `
+            <button
+              type="button"
+              onclick="filterByFormula('${c}')"
+              class="px-2.5 py-1 rounded-full text-[11px] font-mono font-semibold border transition-all ${
+                state.activeFormula === c
+                  ? 'bg-white text-[#050505] border-white'
+                  : 'bg-white/[0.02] text-[#9A9A9F] border-white/[0.08] hover:border-white/[0.2] hover:text-white'
+              }"
+            >
+              ${c === 'ALL' ? 'Semua' : c}
+            </button>
+          `
+            )
+            .join('');
+      }
+    }
+
+    function formatTimerDisplay(secs) {
+      const m = String(Math.floor(secs / 60)).padStart(2, '0');
+      const s = String(secs % 60).padStart(2, '0');
+      return `${m}:${s}`;
+    }
+
+    function getTimerColorClass(secs) {
+      if (secs === 0) return 'text-[#9A9A9F]';
+      if (secs <= 120) return 'text-emerald-400';
+      return 'text-[#FF2D3F]';
+    }
+
+    function renderQuestions() {
+      const container = document.getElementById('questions-container');
+      if (!container) return;
+
+      const list = getFilteredQuestions();
+
+      if (list.length === 0) {
+        container.innerHTML = `
+          <div class="p-12 rounded-[24px] bg-white/[0.02] border border-white/[0.08] text-center">
+            <p class="text-base font-semibold text-[#F5F5F5]">
+              Tidak ada pertanyaan yang cocok dengan filter Anda.
+            </p>
+            <p class="text-xs text-[#9A9A9F] mt-1 mb-4">
+              Coba ubah kata kunci pencarian atau reset filter kategori dan rumus.
+            </p>
+            <button
+              type="button"
+              onclick="resetAllFilters()"
+              class="px-4 py-2 rounded-[10px] bg-[#E11D2E] text-white text-xs font-semibold"
+            >
+              Reset Semua Filter
+            </button>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = list
+        .map((item) => {
+          const isOpen = state.openIds.has(item.id);
+          const isMastered = state.masteredIds.has(item.id);
+          const matchedFormulas = FORMULAS.filter((f) => item.formulas.includes(f.code));
+          const timer = state.timers[item.id] || { seconds: 0, running: false };
+          const hideAnswerInSelfTest = state.selfTestMode && !state.revealedSelfTestIds.has(item.id);
+
+          return `
+            <article
+              id="question-card-${item.id}"
+              class="group relative rounded-[20px] transition-all duration-300 bg-dot-grid ${
+                isOpen
+                  ? 'bg-[#0E0E11] border border-[#E11D2E]/45 shadow-[0_12px_40px_-15px_rgba(225,29,46,0.22),inset_0_1px_0_rgba(255,255,255,0.08)]'
+                  : 'bg-white/[0.025] border border-white/[0.08] hover:border-[#E11D2E]/35 hover:-translate-y-0.5 shadow-[inset_0_1px_0_rgba(255,255,255,0.06)]'
+              }"
+            >
+              <!-- Clickable Accordion Trigger -->
+              <button
+                type="button"
+                onclick="toggleQuestion(${item.id})"
+                aria-expanded="${isOpen}"
+                aria-controls="answer-panel-${item.id}"
+                class="w-full text-left px-4 sm:px-6 py-4 sm:py-5 flex items-start sm:items-center justify-between gap-3 sm:gap-4 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E11D2E] rounded-[20px]"
+              >
+                <div class="flex items-start sm:items-center gap-3.5 sm:gap-4 min-w-0 flex-1">
+                  <div
+                    class="shrink-0 w-9 h-9 sm:w-10 sm:h-10 rounded-[11px] flex items-center justify-center font-mono text-xs sm:text-sm font-semibold border transition-colors ${
+                      isMastered
+                        ? 'bg-emerald-500/15 border-emerald-500/40 text-emerald-400'
+                        : isOpen
+                        ? 'bg-[#E11D2E] border-[#FF2D3F] text-white shadow-[0_0_20px_rgba(225,29,46,0.45)]'
+                        : 'bg-white/[0.04] border-white/[0.1] text-[#F5F5F5] group-hover:border-[#E11D2E]/40'
+                    }"
+                  >
+                    ${isMastered ? '✓' : String(item.id).padStart(2, '0')}
+                  </div>
+
+                  <div class="min-w-0 flex-1">
+                    <div class="flex flex-wrap items-center gap-2 mb-1.5">
+                      <span
+                        class="text-[10px] uppercase tracking-[0.12em] font-semibold px-2 py-0.5 rounded-full border ${
+                          item.section === 'HRD'
+                            ? 'bg-white/[0.04] text-[#9A9A9F] border-white/[0.08]'
+                            : 'bg-[#E11D2E]/10 text-[#FF6B78] border-[#E11D2E]/25'
+                        }"
+                      >
+                        ${escapeHtml(item.section)}
+                      </span>
+                      <span class="text-[11px] text-[#9A9A9F] truncate">${escapeHtml(item.group)}</span>
+                    </div>
+                    <h3 class="text-[15px] sm:text-[17px] font-semibold text-[#F5F5F5] leading-snug tracking-[-0.01em] group-hover:text-white transition-colors">
+                      ${escapeHtml(item.question)}
+                    </h3>
+                  </div>
+                </div>
+
+                <div class="flex items-center gap-2.5 sm:gap-3 shrink-0 self-center">
+                  <div class="hidden md:flex items-center gap-1.5">
+                    ${item.formulas
+                      .map(
+                        (fCode) => `
+                      <span
+                        class="px-2.5 py-1 rounded-full text-[11px] font-mono font-semibold tracking-wide border transition-colors ${
+                          isOpen
+                            ? 'bg-[#E11D2E]/20 text-[#FF5A68] border-[#E11D2E]/45'
+                            : 'bg-white/[0.04] text-[#D4D4D8] border-white/[0.1]'
+                        }"
+                      >
+                        ${fCode}
+                      </span>
+                    `
+                      )
+                      .join('')}
+                  </div>
+
+                  <div
+                    class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-[10px] border text-xs font-medium transition-all ${
+                      isOpen
+                        ? 'bg-[#E11D2E]/15 border-[#E11D2E]/40 text-white'
+                        : 'bg-white/[0.03] border-white/[0.08] text-[#9A9A9F] group-hover:text-[#F5F5F5] group-hover:border-white/[0.16]'
+                    }"
+                  >
+                    <span class="hidden sm:inline">${isOpen ? 'Tutup' : 'Cara Jawab'}</span>
+                    <svg
+                      class="w-4 h-4 transition-transform duration-300 ${isOpen ? 'rotate-180 text-[#FF2D3F]' : ''}"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <polyline points="6 9 12 15 18 9" />
+                    </svg>
+                  </div>
+                </div>
+              </button>
+
+              <!-- Expandable Answer Drawer -->
+              <div id="answer-panel-${item.id}" class="accordion-grid ${isOpen ? 'accordion-open' : ''}">
+                <div class="overflow-hidden">
+                  <div class="px-4 sm:px-6 pb-5 sm:pb-6 pt-1 border-t border-white/[0.07]">
+                    <!-- 1. Formula Steps -->
+                    <div class="mt-4 mb-4 p-3.5 sm:p-4 rounded-[16px] bg-[#070708]/90 border border-white/[0.07]">
+                      <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                        <span class="text-xs font-semibold uppercase tracking-[0.08em] text-[#F5F5F5]">
+                          ● Rumus Menjawab: ${item.formulas.join(' + ')}
+                        </span>
+                        <div class="flex items-center gap-2">
+                          ${matchedFormulas
+                            .map(
+                              (mf) => `
+                            <button
+                              type="button"
+                              onclick="filterByFormula('${mf.code}')"
+                              class="text-[11px] text-[#9A9A9F] hover:text-[#FF4D5E] underline decoration-white/20 underline-offset-4 transition-colors"
+                            >
+                              Filter soal ${mf.code}
+                            </button>
+                          `
+                            )
+                            .join('')}
+                        </div>
+                      </div>
+
+                      <div class="space-y-2.5">
+                        ${matchedFormulas
+                          .map(
+                            (mf) => `
+                          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2">
+                            ${mf.steps
+                              .map(
+                                (st, sIdx) => `
+                              <div class="p-2.5 rounded-[12px] bg-white/[0.025] border border-white/[0.06] flex flex-col gap-1">
+                                <div class="flex items-center gap-1.5">
+                                  <span class="w-4 h-4 rounded-full bg-[#E11D2E]/20 text-[#FF5A68] font-mono text-[10px] font-bold flex items-center justify-center">
+                                    ${sIdx + 1}
+                                  </span>
+                                  <span class="text-xs font-semibold text-[#F5F5F5]">${escapeHtml(st.label)}</span>
+                                </div>
+                                <p class="text-[11px] leading-relaxed text-[#9A9A9F]">${escapeHtml(st.desc)}</p>
+                              </div>
+                            `
+                              )
+                              .join('')}
+                          </div>
+                        `
+                          )
+                          .join('')}
+                      </div>
+                    </div>
+
+                    <!-- 2. Sample Answer Box -->
+                    <div class="relative p-4 sm:p-5 rounded-[16px] bg-gradient-to-b from-white/[0.04] to-white/[0.015] border border-white/[0.09]">
+                      <div class="flex items-center justify-between gap-2 mb-2.5">
+                        <span class="text-[11px] font-mono uppercase tracking-[0.12em] text-[#9A9A9F]">
+                          Kerangka &amp; Contoh Jawaban
+                        </span>
+                        <span class="text-[11px] text-[#9A9A9F]">
+                          Target durasi: <strong class="text-[#F5F5F5]">1–2 menit</strong>
+                        </span>
+                      </div>
+
+                      ${
+                        hideAnswerInSelfTest
+                          ? `
+                        <div class="py-6 px-4 text-center rounded-[12px] bg-[#050505]/70 border border-dashed border-white/[0.14]">
+                          <p class="text-sm text-[#9A9A9F] mb-3">
+                            <strong class="text-[#F5F5F5]">Mode Uji Diri Aktif:</strong> Coba jawab
+                            dengan suara lantang mengikuti urutan
+                            <span class="text-[#FF5A68] font-mono font-semibold">${item.formulas.join(' + ')}</span>
+                            di atas sebelum membuka contoh jawaban.
+                          </p>
+                          <button
+                            type="button"
+                            onclick="revealSelfTestAnswer(${item.id})"
+                            class="inline-flex items-center gap-2 px-4 py-2 rounded-[10px] bg-[#E11D2E] hover:bg-[#FF2D3F] text-white text-xs font-semibold transition-all shadow-[0_0_20px_rgba(225,29,46,0.35)]"
+                          >
+                            Tampilkan Contoh Jawaban
+                          </button>
+                        </div>
+                      `
+                          : `
+                        <p class="text-[15px] sm:text-base leading-[1.78] text-[#E5E5E7] font-normal tracking-[-0.005em]">
+                          ${formatAnswerHtml(item.answer)}
+                        </p>
+                      `
+                      }
+
+                      ${
+                        item.note
+                          ? `
+                        <div class="mt-4 pt-3.5 border-t border-white/[0.07] flex items-start gap-2.5">
+                          <span class="text-[#E11D2E] font-bold text-xs mt-0.5">ⓘ</span>
+                          <p class="text-xs sm:text-[13px] leading-relaxed text-[#B4B4BC]">
+                            <span class="font-semibold text-[#F5F5F5]">Catatan Strategis: </span>
+                            ${escapeHtml(item.note)}
+                          </p>
+                        </div>
+                      `
+                          : ''
+                      }
+                    </div>
+
+                    <!-- 3. Bottom Action Toolbar -->
+                    <div class="mt-4 flex flex-wrap items-center justify-between gap-3">
+                      <div class="flex flex-wrap items-center gap-2">
+                        <button
+                          type="button"
+                          onclick="toggleMastered(${item.id})"
+                          class="inline-flex items-center gap-2 px-3.5 py-2 rounded-[10px] text-xs font-semibold border transition-all ${
+                            isMastered
+                              ? 'bg-emerald-500/15 border-emerald-500/40 text-emerald-300'
+                              : 'bg-white/[0.03] border-white/[0.1] text-[#F5F5F5] hover:border-white/[0.22]'
+                          }"
+                        >
+                          <span>${isMastered ? '✓ Sudah Dikuasai' : '○ Tandai Dikuasai'}</span>
+                        </button>
+
+                        <button
+                          id="copy-btn-${item.id}"
+                          type="button"
+                          onclick="copyQuestionAnswer(${item.id})"
+                          class="inline-flex items-center gap-2 px-3.5 py-2 rounded-[10px] text-xs font-medium bg-white/[0.03] border border-white/[0.1] text-[#9A9A9F] hover:text-[#F5F5F5] hover:border-white/[0.2] transition-all"
+                        >
+                          Salin Kerangka
+                        </button>
+                      </div>
+
+                      <!-- Practice Stopwatch -->
+                      <div class="inline-flex items-center gap-2 px-2.5 py-1.5 rounded-[10px] bg-white/[0.03] border border-white/[0.08]">
+                        <span class="text-[#E11D2E] text-xs">⏱</span>
+                        <span
+                          id="timer-display-${item.id}"
+                          class="font-mono text-xs font-semibold tabular-nums ${getTimerColorClass(timer.seconds)}"
+                        >
+                          ${formatTimerDisplay(timer.seconds)}
+                        </span>
+                        <span class="text-[11px] text-[#9A9A9F] hidden sm:inline">/ 02:00</span>
+                        <button
+                          id="timer-toggle-${item.id}"
+                          type="button"
+                          onclick="toggleTimer(${item.id})"
+                          aria-label="Mulai atau jeda timer latihan"
+                          class="px-1.5 py-0.5 rounded bg-white/[0.06] hover:bg-white/15 text-[11px] text-[#F5F5F5] transition-colors"
+                        >
+                          ${timer.running ? 'Jeda' : 'Mulai'}
+                        </button>
+                        <button
+                          id="timer-reset-${item.id}"
+                          type="button"
+                          onclick="resetTimer(${item.id})"
+                          aria-label="Reset timer"
+                          class="${timer.seconds > 0 ? '' : 'hidden'} px-1.5 py-0.5 rounded hover:bg-white/10 text-[11px] text-[#9A9A9F] hover:text-white transition-colors"
+                        >
+                          Reset
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+          `;
+        })
+        .join('');
+    }
+
+    /* ======================================================================
+       EVENT HANDLERS & ACTIONS
+       ====================================================================== */
+    function toggleQuestion(id) {
+      if (state.openIds.has(id)) {
+        state.openIds.delete(id);
+      } else {
+        state.openIds.add(id);
+      }
+      renderQuestions();
+    }
+
+    function toggleMastered(id) {
+      if (state.masteredIds.has(id)) {
+        state.masteredIds.delete(id);
+      } else {
+        state.masteredIds.add(id);
+      }
+      saveMastered();
+      updateProgressUI();
+      renderFilterControls();
+      renderQuestions();
+    }
+
+    function resetAllMastered() {
+      state.masteredIds.clear();
+      saveMastered();
+      updateProgressUI();
+      renderFilterControls();
+      renderQuestions();
+    }
+
+    function selectHubFormula(code) {
+      state.selectedHubFormula = code;
+      renderFormulaHub();
+    }
+
+    function filterByFormula(code) {
+      state.activeFormula = code;
+      renderFilterControls();
+      renderQuestions();
+    }
+
+    function setSectionFilter(sec) {
+      state.activeSection = sec;
+      renderFilterControls();
+      renderQuestions();
+    }
+
+    function resetAllFilters() {
+      state.searchQuery = '';
+      state.activeSection = 'ALL';
+      state.activeFormula = 'ALL';
+      const searchEl = document.getElementById('search-input');
+      if (searchEl) searchEl.value = '';
+      const clearBtn = document.getElementById('clear-search-btn');
+      if (clearBtn) clearBtn.classList.add('hidden');
+      renderFilterControls();
+      renderQuestions();
+    }
+
+    function revealSelfTestAnswer(id) {
+      state.revealedSelfTestIds.add(id);
+      renderQuestions();
+    }
+
+    function copyQuestionAnswer(id) {
+      const item = QUESTIONS_DATA.find((q) => q.id === id);
+      if (!item) return;
+      const payload = `Pertanyaan #${item.id}: ${item.question}\nRumus: ${item.formulas.join(' + ')}\nContoh Jawaban:\n${item.answer}`;
+      try {
+        if (navigator.clipboard) {
+          navigator.clipboard.writeText(payload);
+        }
+      } catch (e) {}
+
+      const btn = document.getElementById(`copy-btn-${id}`);
+      if (btn) {
+        btn.textContent = '✓ Tersalin';
+        btn.classList.add('text-emerald-300', 'border-emerald-500/40');
+        setTimeout(() => {
+          btn.textContent = 'Salin Kerangka';
+          btn.classList.remove('text-emerald-300', 'border-emerald-500/40');
+        }, 1600);
+      }
+    }
+
+    function toggleTimer(id) {
+      if (!state.timers[id]) {
+        state.timers[id] = { seconds: 0, running: false };
+      }
+      state.timers[id].running = !state.timers[id].running;
+
+      const toggleBtn = document.getElementById(`timer-toggle-${id}`);
+      if (toggleBtn) {
+        toggleBtn.textContent = state.timers[id].running ? 'Jeda' : 'Mulai';
+      }
+    }
+
+    function resetTimer(id) {
+      state.timers[id] = { seconds: 0, running: false };
+      const disp = document.getElementById(`timer-display-${id}`);
+      const toggleBtn = document.getElementById(`timer-toggle-${id}`);
+      const resetBtn = document.getElementById(`timer-reset-${id}`);
+      if (disp) {
+        disp.textContent = '00:00';
+        disp.className = 'font-mono text-xs font-semibold tabular-nums text-[#9A9A9F]';
+      }
+      if (toggleBtn) toggleBtn.textContent = 'Mulai';
+      if (resetBtn) resetBtn.classList.add('hidden');
+    }
+
+    function jumpToQuestion(id) {
+      state.openIds.add(id);
+      renderQuestions();
+      setTimeout(() => {
+        const el = document.getElementById(`question-card-${id}`);
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }, 60);
+    }
+
+    function activatePersonalizerFromCard() {
+      state.showPersonalizer = true;
+      const drawer = document.getElementById('personalizer-drawer');
+      const btn = document.getElementById('toggle-personalizer-btn');
+      if (drawer) drawer.classList.remove('hidden');
+      if (btn) {
+        btn.classList.add('bg-white/[0.12]', 'border-white/[0.28]', 'text-white');
+      }
+      const bank = document.getElementById('bank-soal');
+      if (bank) bank.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function openSimModal() {
+      const modal = document.getElementById('sim-modal');
+      if (modal) {
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      }
+    }
+
+    function closeSimModal() {
+      const modal = document.getElementById('sim-modal');
+      if (modal) {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+    }
+
+    function startSelfTestFromModal() {
+      closeSimModal();
+      state.selfTestMode = true;
+      state.revealedSelfTestIds.clear();
+      const btn = document.getElementById('toggle-selftest-btn');
+      if (btn) {
+        btn.classList.add('bg-[#E11D2E]/20', 'border-[#E11D2E]/55', 'text-[#FF6B78]');
+      }
+      renderQuestions();
+      const bank = document.getElementById('bank-soal');
+      if (bank) bank.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    /* ======================================================================
+       INITIALIZATION & GLOBAL LISTENERS
+       ====================================================================== */
+    document.addEventListener('DOMContentLoaded', () => {
+      renderStaticLists();
+      renderFormulaHub();
+      renderFilterControls();
+      renderQuestions();
+      updateProgressUI();
+
+      // Search Input
+      const searchInput = document.getElementById('search-input');
+      const clearSearchBtn = document.getElementById('clear-search-btn');
+      if (searchInput) {
+        searchInput.addEventListener('input', (e) => {
+          state.searchQuery = e.target.value;
+          if (clearSearchBtn) {
+            if (state.searchQuery) clearSearchBtn.classList.remove('hidden');
+            else clearSearchBtn.classList.add('hidden');
+          }
+          renderQuestions();
+        });
+      }
+      if (clearSearchBtn) {
+        clearSearchBtn.addEventListener('click', () => {
+          state.searchQuery = '';
+          if (searchInput) searchInput.value = '';
+          clearSearchBtn.classList.add('hidden');
+          renderQuestions();
+        });
+      }
+
+      // Self-Test Mode Toggle
+      const selfTestBtn = document.getElementById('toggle-selftest-btn');
+      if (selfTestBtn) {
+        selfTestBtn.addEventListener('click', () => {
+          state.selfTestMode = !state.selfTestMode;
+          state.revealedSelfTestIds.clear();
+          if (state.selfTestMode) {
+            selfTestBtn.classList.add('bg-[#E11D2E]/20', 'border-[#E11D2E]/55', 'text-[#FF6B78]');
+          } else {
+            selfTestBtn.classList.remove('bg-[#E11D2E]/20', 'border-[#E11D2E]/55', 'text-[#FF6B78]');
+          }
+          renderQuestions();
+        });
+      }
+
+      // Personalizer Drawer Toggle
+      const personalizerBtn = document.getElementById('toggle-personalizer-btn');
+      const personalizerDrawer = document.getElementById('personalizer-drawer');
+      if (personalizerBtn && personalizerDrawer) {
+        personalizerBtn.addEventListener('click', () => {
+          state.showPersonalizer = !state.showPersonalizer;
+          personalizerDrawer.classList.toggle('hidden', !state.showPersonalizer);
+          personalizerBtn.classList.toggle('bg-white/[0.12]', state.showPersonalizer);
+          personalizerBtn.classList.toggle('border-white/[0.28]', state.showPersonalizer);
+        });
+      }
+
+      // Profile Inputs
+      ['status', 'jurusan', 'sertifikasi', 'perusahaan'].forEach((field) => {
+        const inp = document.getElementById(`prof-${field}`);
+        if (inp) {
+          inp.addEventListener('input', (e) => {
+            state.profile[field] = e.target.value;
+            renderQuestions();
+          });
+        }
+      });
+
+      const resetProfileBtn = document.getElementById('reset-profile-btn');
+      if (resetProfileBtn) {
+        resetProfileBtn.addEventListener('click', () => {
+          state.profile = { status: '', jurusan: '', sertifikasi: '', perusahaan: '' };
+          ['status', 'jurusan', 'sertifikasi', 'perusahaan'].forEach((field) => {
+            const inp = document.getElementById(`prof-${field}`);
+            if (inp) inp.value = '';
+          });
+          renderQuestions();
+        });
+      }
+
+      // Expand / Collapse All
+      const expandAllBtn = document.getElementById('expand-all-btn');
+      if (expandAllBtn) {
+        expandAllBtn.addEventListener('click', () => {
+          const filtered = getFilteredQuestions();
+          state.openIds = new Set(filtered.map((q) => q.id));
+          renderQuestions();
+        });
+      }
+
+      const collapseAllBtn = document.getElementById('collapse-all-btn');
+      if (collapseAllBtn) {
+        collapseAllBtn.addEventListener('click', () => {
+          state.openIds.clear();
+          renderQuestions();
+        });
+      }
+
+      // Global Timer Ticker (updates DOM smoothly without full re-render)
+      setInterval(() => {
+        Object.keys(state.timers).forEach((key) => {
+          const t = state.timers[key];
+          if (t && t.running) {
+            t.seconds += 1;
+            const disp = document.getElementById(`timer-display-${key}`);
+            const resetBtn = document.getElementById(`timer-reset-${key}`);
+            if (disp) {
+              disp.textContent = formatTimerDisplay(t.seconds);
+              disp.className = `font-mono text-xs font-semibold tabular-nums ${getTimerColorClass(t.seconds)}`;
+            }
+            if (resetBtn && t.seconds > 0) {
+              resetBtn.classList.remove('hidden');
+            }
+          }
+        });
+      }, 1000);
+
+      // Subtle 3D Tilt Flatten on Scroll
+      const prefersReduced =
+        window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const mockup = document.getElementById('hero-3d-mockup');
+      if (mockup) {
+        if (prefersReduced) {
+          mockup.style.transform = 'rotateX(0deg)';
+        } else {
+          window.addEventListener(
+            'scroll',
+            () => {
+              const tilt = Math.max(0, 11 - window.scrollY * 0.025);
+              mockup.style.transform = `rotateX(${tilt}deg)`;
+            },
+            { passive: true }
+          );
+        }
+      }
+
+      // IntersectionObserver for Section Fade-Up
+      const sections = document.querySelectorAll('.reveal-section');
+      if ('IntersectionObserver' in window) {
+        const obs = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                obs.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.08 }
+        );
+        sections.forEach((s) => obs.observe(s));
+      } else {
+        sections.forEach((s) => s.classList.add('is-visible'));
+      }
+    });
+  </script>
+</body>
+</html>
